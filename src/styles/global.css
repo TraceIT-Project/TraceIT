@@ -2945,6 +2945,49 @@ a.contact-item:hover {
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 16px;
 }
+
+/* Nosotros: cifras de trayectoria y perfiles del equipo */
+.figures {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+.figure {
+  padding: 28px 24px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: #fff;
+}
+.figure dt {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 4vw, 3rem);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: var(--navy-800);
+}
+.figure dd {
+  margin: 14px 0 0;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+.profiles {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.profile .profile__role {
+  margin-top: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--teal-700);
+}
+.profile .chips {
+  margin-top: auto;
+  padding-top: 20px;
+}
 .value {
   padding: 28px 24px;
   border: 1px solid var(--d-line);
@@ -3596,8 +3639,12 @@ textarea.input {
   .span-6 {
     grid-column: span 2;
   }
-  .values {
+  .values,
+  .figures {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .profiles {
+    grid-template-columns: minmax(0, 1fr);
   }
   .models {
     grid-template-columns: minmax(0, 1fr);
@@ -3907,6 +3954,9 @@ textarea.input {
   }
   .kpi:nth-child(3) {
     display: none;
+  }
+  .figures {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 

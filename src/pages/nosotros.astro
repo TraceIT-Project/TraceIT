@@ -5,6 +5,39 @@ import PageHero from "../components/PageHero.astro";
 import Icon from "../components/Icon.astro";
 import equipo from "../assets/photos/equipo-postits.jpg";
 
+// Cifras reales de la trayectoria del equipo (sin atribuirlas a nadie)
+const figures = [
+  ["+10 TB", "de datos al día en las plataformas de mayor volumen en las que hemos trabajado"],
+  ["+40", "procesos de negocio automatizados por el equipo"],
+  ["6", "sectores: aeroespacial y defensa, banca, industria, agroalimentario, hostelería y consultoría"],
+  ["3", "nubes en las que desplegamos: AWS, Azure y Google Cloud"],
+];
+
+// Perfiles del equipo, sin nombres
+const profiles = [
+  {
+    icon: "monitor-smartphone",
+    title: "Ingeniería de software y cloud",
+    role: "Dirección técnica y arquitectura",
+    text: "Aplicaciones web, APIs y plataformas en la nube. Experiencia liderando equipos de desarrollo en proyectos aeroespaciales, de defensa y de banca, donde la seguridad y la calidad no se negocian.",
+    stack: ["Angular", "React", "Node.js", "Java", ".NET", "Kubernetes", "Terraform"],
+  },
+  {
+    icon: "database",
+    title: "Ingeniería de datos y automatización",
+    role: "Arquitectura de datos e IA aplicada",
+    text: "Plataformas de datos a gran escala, integración de sistemas y automatización con IA. Flujos de más de 10 TB al día y más de 40 procesos automatizados en empresas industriales y agroalimentarias.",
+    stack: ["Python", "Kafka", "Databricks", "dbt", "Snowflake", "Airbyte"],
+  },
+  {
+    icon: "chart-no-axes-combined",
+    title: "Datos, analítica e inteligencia artificial",
+    role: "Analítica y machine learning",
+    text: "Del dato en bruto al indicador de negocio: data warehouse, cuadros de mando y modelos de machine learning, búsqueda con IA sobre documentos y procesamiento del lenguaje.",
+    stack: ["BigQuery", "PostgreSQL", "Power BI", "PyTorch", "Hugging Face", "FastAPI"],
+  },
+];
+
 const values = [
   ["messages-square", "Claridad", "Hablamos tu idioma, sin tecnicismos ni letra pequeña. Siempre sabes en qué punto está tu proyecto."],
   ["handshake", "Honestidad", "Si algo no tiene sentido para tu negocio, te lo decimos, aunque no nos convenga."],
@@ -12,23 +45,25 @@ const values = [
   ["life-buoy", "Compromiso", "Nos implicamos en tu proyecto antes, durante y después de la entrega."],
 ];
 
-const commitments = [
-  ["key-round", "El código es tuyo", "Código fuente, documentación y accesos al terminar."],
-  ["receipt", "Presupuesto cerrado por fases", "Sabes qué pagas y qué recibes en cada entrega."],
-  ["repeat", "Entregas a tu medida", "Acordamos contigo el ritmo y ves el avance desde el principio."],
-  ["clock", "Respuesta en menos de 24 horas", "La primera reunión es gratuita y sin compromiso."],
+const rigor = [
+  ["circle-check", "Calidad comprobada", "Revisión de código entre compañeros, tests automáticos e integración continua en cada entrega."],
+  ["lock", "Seguridad y RGPD", "Datos alojados en la Unión Europea, cifrados y con el mínimo acceso necesario. Firmamos el contrato de encargo del tratamiento."],
+  ["file-text", "Confidencialidad", "Firmamos un acuerdo de confidencialidad antes de ver tus datos, tus procesos o tu código."],
+  ["history", "Documentación y traspaso", "Todo queda documentado y formamos a tu equipo para que no dependa de nosotros."],
+  ["key-round", "El código es tuyo", "Al terminar recibes el código fuente, la documentación y todos los accesos."],
+  ["receipt", "Presupuesto cerrado por fases", "Sabes qué pagas y qué recibes en cada entrega. Sin sorpresas en la factura."],
 ];
 ---
 
 <Base
   title="Nosotros · TraceIT, desarrollo de software a medida en Málaga"
-  description="Somos TraceIT, un equipo de desarrollo de software a medida en Málaga. Herramientas claras y fáciles de mantener para empresas de España y Latinoamérica."
+  description="Consultora de software, datos e inteligencia artificial en Málaga: un equipo senior que diseña y construye herramientas a medida para tu empresa."
   active="nosotros"
 >
   <PageHero
     eyebrow="Nosotros"
-    title="Construimos software que da gusto usar"
-    lead="Somos un equipo de desarrollo de software en Málaga. Ayudamos a empresas de España y Latinoamérica a trabajar mejor con herramientas hechas a su medida: claras, útiles y fáciles de mantener."
+    title="Ingeniería de software y datos al servicio de tu negocio"
+    lead="Somos una consultora de software, datos e inteligencia artificial en Málaga. Ayudamos a empresas de España y Latinoamérica a trabajar mejor con herramientas hechas a su medida: claras, útiles y fáciles de mantener."
     overlap
   />
   <div class="container overlap-photo" data-reveal="clip">
@@ -48,7 +83,7 @@ const commitments = [
         <div class="story__body" data-reveal>
           <p>Muchas empresas acaban adaptando su forma de trabajar a programas que no encajan con ellas: hojas de cálculo que crecen sin control, herramientas que no se hablan entre sí y procesos que dependen de copiar y pegar.</p>
           <p>En TraceIT hacemos lo contrario. Escuchamos cómo trabaja cada empresa, trazamos un plan claro y construimos el software que necesita, ni más ni menos. Sin tecnicismos innecesarios, con presupuestos cerrados y entregas que puedes ver y probar desde el principio.</p>
-          <p>Y cuando el software ya funciona, seguimos a tu lado para mantenerlo y hacerlo crecer.</p>
+          <p>Combinamos desarrollo a medida, ingeniería de datos e inteligencia artificial con un mismo objetivo: que la tecnología resuelva un problema real del negocio. Y cuando el software ya funciona, seguimos a tu lado para mantenerlo y hacerlo crecer.</p>
         </div>
         <h3 class="name-title" data-reveal>Por qué nos llamamos TraceIT</h3>
         <div class="name-card" data-stagger>
@@ -56,6 +91,46 @@ const commitments = [
           <div class="name-card__item"><b>Trazabilidad</b><p>Cada decisión, cada cambio y cada entrega quedan documentados y a tu alcance.</p></div>
           <div class="name-card__item"><b><span>IT</span></b><p>Tecnología al servicio de tu negocio. Es nuestro oficio.</p></div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--soft" aria-labelledby="trayectoria-title">
+    <div class="container">
+      <div class="sec-head sec-head--split" data-reveal>
+        <p class="eyebrow">Trayectoria</p>
+        <h2 class="h2" id="trayectoria-title">Experiencia en proyectos exigentes</h2>
+        <div class="sec-head__side">
+          <p class="lead">El equipo viene de proyectos aeroespaciales y de defensa, banca regulada y plataformas de datos a gran escala. Esa exigencia es la que aplicamos en cada proyecto, sea grande o pequeño.</p>
+        </div>
+      </div>
+      <dl class="figures" data-stagger>
+        {figures.map(([value, label]) => (
+          <div class="figure"><dt>{value}</dt><dd>{label}</dd></div>
+        ))}
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="equipo-title">
+    <div class="container">
+      <div class="sec-head sec-head--split" data-reveal>
+        <p class="eyebrow">El equipo</p>
+        <h2 class="h2" id="equipo-title">Un equipo senior y pequeño, a propósito</h2>
+        <div class="sec-head__side">
+          <p class="lead">Quien te atiende en la primera reunión es quien diseña y construye tu proyecto. Sin intermediarios ni perfiles que aprendan con tu presupuesto.</p>
+        </div>
+      </div>
+      <div class="profiles" data-stagger>
+        {profiles.map((p) => (
+          <article class="card spot profile">
+            <span class="icon-box"><Icon name={p.icon} /></span>
+            <h3>{p.title}</h3>
+            <p class="profile__role">{p.role}</p>
+            <p>{p.text}</p>
+            <ul class="chips">{p.stack.map((s) => <li class="chip">{s}</li>)}</ul>
+          </article>
+        ))}
       </div>
     </div>
   </section>
@@ -74,21 +149,22 @@ const commitments = [
     </div>
   </section>
 
-  <section class="section section--soft" aria-labelledby="compromisos-title">
+  <section class="section section--soft" aria-labelledby="rigor-title">
     <div class="container">
       <div class="sec-head sec-head--split" data-reveal>
-        <p class="eyebrow">Nuestros compromisos</p>
-        <h2 class="h2" id="compromisos-title">Lo que puedes esperar de nosotros</h2>
+        <p class="eyebrow">Nuestras garantías</p>
+        <h2 class="h2" id="rigor-title">Rigor de gran empresa, trato cercano</h2>
         <div class="sec-head__side">
           <p class="lead">Las mismas reglas en cada proyecto, sea grande o pequeño.</p>
           <a class="link-arrow" href="/como-trabajamos/">Ver cómo trabajamos <Icon name="arrow-right" /></a>
         </div>
       </div>
       <div class="bento" data-stagger>
-        {commitments.map(([icon, title, text]) => (
-          <article class="card span-3 spot commitment">
+        {rigor.map(([icon, title, text]) => (
+          <article class="card span-2 spot">
             <span class="icon-box"><Icon name={icon} /></span>
-            <div><h3>{title}</h3><p>{text}</p></div>
+            <h3>{title}</h3>
+            <p>{text}</p>
           </article>
         ))}
       </div>
