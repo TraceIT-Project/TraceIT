@@ -18,8 +18,7 @@ results:
   - { value: "1", label: "única versión de las cifras para toda la empresa" }
 stack: [Python, PostgreSQL, React, Power BI]
 duration: 3 meses
-featured: true
-order: 3
+order: 11
 ---
 
 ## Qué construimos
@@ -28,3 +27,16 @@ order: 3
 - Cuadro de mando de ventas, márgenes y previsión.
 - Vistas por zona, comercial y cliente, con permisos según el perfil.
 - Informe semanal que se envía solo a dirección.
+
+## Cómo lo hicimos
+
+- **Mes 1 · Indicadores.** Acordamos con dirección y ventas qué se mide y cómo se calcula cada cifra, para que todos hablen de lo mismo.
+- **Mes 2 · Integración.** Cargas nocturnas desde el ERP y el CRM a la base de datos analítica, con controles que avisan si algo no cuadra.
+- **Mes 3 · Cuadro de mando.** Vistas por perfil, informe automático para dirección y formación al equipo comercial.
+
+## Tecnologías que usamos
+
+- **Python:** extracción y cruce de los datos del ERP y del CRM cada noche.
+- **PostgreSQL:** base de datos analítica con el histórico de ventas, márgenes y previsiones.
+- **Power BI:** cuadro de mando con permisos según el perfil de cada usuario.
+- **React:** pantalla para mantener objetivos y previsiones por comercial sin tocar hojas de cálculo.

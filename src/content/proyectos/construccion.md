@@ -18,7 +18,7 @@ results:
   - { value: "Tiempo real", label: "coste actualizado de cada obra" }
 stack: [React, Laravel, MySQL]
 duration: 4 meses
-order: 4
+order: 12
 ---
 
 ## Qué construimos
@@ -27,3 +27,15 @@ order: 4
 - Panel de oficina con horas, materiales y costes por obra.
 - Exportación mensual preparada para nóminas.
 - Avisos de desviaciones de coste respecto al presupuesto de la obra.
+
+## Cómo lo hicimos
+
+- **Mes 1 · Diseño en obra.** Prototipo de la app probado por encargados en dos obras reales, con y sin cobertura.
+- **Meses 2-3 · App y panel.** App de partes que funciona sin conexión y panel de oficina con horas, materiales y costes.
+- **Mes 4 · Nóminas y despliegue.** Exportación para nóminas, avisos de desviación y puesta en marcha obra a obra.
+
+## Tecnologías que usamos
+
+- **React:** app de partes que funciona sin conexión y panel web para la oficina.
+- **Laravel:** backend, cálculo de costes por obra y exportación mensual para nóminas.
+- **MySQL:** base de datos de obras, partes, horas y materiales.

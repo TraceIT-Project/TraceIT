@@ -18,7 +18,7 @@ results:
   - { value: "Todos", label: "los centros con los datos unificados" }
 stack: [Angular, .NET, SQL Server, Azure]
 duration: 6 meses
-order: 6
+order: 14
 ---
 
 ## Qué construimos
@@ -27,3 +27,16 @@ order: 6
 - Historial del paciente centralizado y con control de accesos.
 - Recordatorios automáticos de cita.
 - Migración por fases de quince años de datos, conviviendo con el sistema antiguo.
+
+## Cómo lo hicimos
+
+- **Mes 1 · Auditoría.** Revisión de la aplicación antigua y de sus datos, y plan para sustituirla centro a centro sin cerrar ninguna agenda.
+- **Meses 2-4 · Nueva aplicación.** Agenda multicentro, historial y recordatorios, sincronizados con el sistema antiguo durante la transición.
+- **Meses 5-6 · Migración y despliegue.** Migración de los datos por centros, formación del personal de recepción y retirada del sistema antiguo.
+
+## Tecnologías que usamos
+
+- **Angular:** aplicación web de agenda e historial, accesible desde cualquier centro y en remoto.
+- **.NET:** backend, recordatorios automáticos y sincronización con el sistema antiguo durante la migración.
+- **SQL Server:** base de datos central de pacientes, citas y centros, con control de accesos por perfil.
+- **Azure:** alojamiento en región europea, cifrado de los datos de salud y copias de seguridad.

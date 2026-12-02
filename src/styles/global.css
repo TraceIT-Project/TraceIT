@@ -2768,6 +2768,17 @@ a.contact-item:hover {
   display: grid;
   margin-top: 16px;
 }
+.case__body > * + h2 {
+  margin-top: clamp(40px, 5vw, 56px);
+}
+.case__body p {
+  margin-top: 12px;
+  font-size: 1.075rem;
+}
+.case__body strong {
+  color: var(--ink);
+  font-weight: 600;
+}
 .case__body li {
   position: relative;
   padding: 12px 0 12px 32px;

@@ -18,8 +18,7 @@ results:
   - { value: "Minutos", label: "para localizar un lote ante una reclamación" }
 stack: [Vue.js, Node.js, PostgreSQL, Docker]
 duration: 4 meses
-featured: true
-order: 2
+order: 10
 ---
 
 ## Qué construimos
@@ -28,3 +27,16 @@ order: 2
 - Trazabilidad completa por lote, de la materia prima al cliente.
 - Panel de eficiencia por línea y por turno.
 - Exportación automática de la producción al ERP.
+
+## Cómo lo hicimos
+
+- **Mes 1 · Análisis en planta.** Turnos completos con los operarios para entender cada parte de producción y qué datos pide calidad.
+- **Meses 2-3 · Registro y trazabilidad.** Aplicación para tablets y modelo de trazabilidad por lote, probados en una línea piloto.
+- **Mes 4 · Panel y despliegue.** Panel de eficiencia para dirección, exportación al ERP y extensión al resto de líneas.
+
+## Tecnologías que usamos
+
+- **Vue.js:** aplicación para tablets con botones grandes, pensada para usarse con guantes y de pie.
+- **Node.js:** backend de registro de órdenes, consumos y paradas, y exportación al ERP.
+- **PostgreSQL:** base de datos de producción y trazabilidad, con el árbol completo de cada lote.
+- **Docker:** despliegue en el servidor de la planta, con actualizaciones sin parar la producción.

@@ -13,7 +13,7 @@ const proyectos = defineCollection({
       title: z.string(),
       sector: z.string(),
       summary: z.string(),
-      categories: z.array(z.enum(["web", "movil", "intranet", "dashboard", "integracion", "modernizacion"])).min(1),
+      categories: z.array(z.enum(["ia", "datos", "web", "movil", "intranet", "dashboard", "integracion", "modernizacion"])).min(1),
       tags: z.array(z.string()),
       cover: image(),
       coverAlt: z.string(),

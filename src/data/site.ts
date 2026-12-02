@@ -76,6 +76,8 @@ export const TECH = {
 };
 
 export const PROJECT_CATEGORIES = {
+  ia: "Inteligencia artificial",
+  datos: "Plataforma de datos",
   web: "Aplicación web",
   movil: "App móvil",
   intranet: "Intranet",

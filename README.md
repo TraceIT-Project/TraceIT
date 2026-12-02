@@ -55,13 +55,13 @@ worker/index.js         Worker de Cloudflare: redirige www a traceit.es
 Cada proyecto es un archivo Markdown en `src/content/proyectos/`. El nombre del archivo es su URL (`logistica.md` → `/proyectos/logistica/`). Copia uno existente y cambia:
 
 - `title`, `sector`, `summary`: título, sector del cliente y resumen.
-- `categories`: tipos para los filtros (`web`, `movil`, `intranet`, `dashboard`, `integracion`, `modernizacion`).
+- `categories`: tipos para los filtros (`ia`, `datos`, `web`, `movil`, `intranet`, `dashboard`, `integracion`, `modernizacion`).
 - `tags`: etiquetas visibles sobre la foto.
 - `cover` y `coverAlt`: foto (en `src/assets/photos/`) y su descripción.
 - `metrics` (máx. 2, en la tarjeta) y `results` (máx. 3, en la página del proyecto).
 - `challenge`, `solution`, `stack` y, opcionalmente, `duration`.
 - `featured: true` para que aparezca en la portada (se muestran los 3 primeros según `order`).
-- Debajo del bloque `---`, el texto libre en Markdown ("Qué construimos").
+- Debajo del bloque `---`, el texto libre en Markdown con tres apartados: "Qué construimos", "Cómo lo hicimos" (fases) y "Tecnologías que usamos" (cada tecnología y para qué se usó).
 
 Si falta un campo o tiene un formato incorrecto, `npm run build` avisa del error.
 
