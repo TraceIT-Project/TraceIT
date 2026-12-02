@@ -18,7 +18,7 @@ results:
   - { value: "Minutos", label: "para localizar un lote ante una reclamación" }
 stack: [Vue.js, Node.js, PostgreSQL, Docker]
 duration: 4 meses
-order: 10
+order: 12
 ---
 
 ## Qué construimos

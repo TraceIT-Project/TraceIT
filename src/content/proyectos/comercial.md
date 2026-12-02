@@ -18,7 +18,7 @@ results:
   - { value: "1", label: "única versión de las cifras para toda la empresa" }
 stack: [Python, PostgreSQL, React, Power BI]
 duration: 3 meses
-order: 11
+order: 13
 ---
 
 ## Qué construimos

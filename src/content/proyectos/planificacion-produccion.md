@@ -18,7 +18,7 @@ results:
   - { value: "78 → 92 %", label: "pedidos entregados en plazo" }
 stack: [.NET, Angular, SQL Server, Google OR-Tools, SignalR, Sage 200, Power BI]
 duration: 12 meses
-order: 6
+order: 8
 ---
 
 ## Qué construimos

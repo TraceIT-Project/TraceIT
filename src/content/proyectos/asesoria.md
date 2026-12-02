@@ -18,7 +18,7 @@ results:
   - { value: "24/7", label: "portal disponible para los clientes" }
 stack: [Python, Amazon Textract, Node.js, PostgreSQL, AWS]
 duration: 3 meses
-order: 13
+order: 15
 ---
 
 ## Qué construimos

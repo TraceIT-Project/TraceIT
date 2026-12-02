@@ -18,7 +18,7 @@ results:
   - { value: "1", label: "única fuente de datos para dirección y almacenes" }
 stack: [React, .NET, SQL Server, Azure]
 duration: 5 meses
-order: 9
+order: 11
 ---
 
 ## Qué construimos

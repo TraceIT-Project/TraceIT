@@ -18,7 +18,7 @@ results:
   - { value: "Diario", label: "ventas y márgenes del grupo actualizados" }
 stack: [Azure SQL, Azure Data Factory, dbt, Python, Power BI, Sage 200, a3ERP, Business Central]
 duration: 10 meses
-order: 8
+order: 10
 ---
 
 ## Qué construimos

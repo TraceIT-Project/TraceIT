@@ -10,7 +10,7 @@ coverAlt: Naranjas en cajas de madera en un almacén de fruta
 metrics:
   - { value: "100 %", label: "palets trazados hasta la parcela" }
   - { value: "10 → 2 días", label: "para liquidar a los socios" }
-challenge: Una cooperativa de cítricos con cientos de socios registraba en papel las entradas de fruta, los tratamientos y los partes de recolección, y después los pasaba a su ERP. La trazabilidad que pedían sus clientes se reconstruía a mano ante cada auditoría, y las liquidaciones a los socios tardaban más de una semana en cerrarse.
+challenge: Una cooperativa hortofrutícola con cientos de socios registraba en papel las entradas de fruta, los tratamientos y los partes de recolección, y después los pasaba a su ERP. La trazabilidad que pedían sus clientes se reconstruía a mano ante cada auditoría, y las liquidaciones a los socios tardaban más de una semana en cerrarse.
 solution: Construimos una plataforma con apps que funcionan sin cobertura en el campo y en el almacén, conectada con el ERP de la cooperativa. Cada entrada de fruta queda ligada a su parcela oficial y a sus tratamientos, y cada palet confeccionado, a las entradas que lo forman. Las liquidaciones se calculan solas a partir de esos datos.
 results:
   - { value: "100 %", label: "de los palets trazados hasta la parcela" }
@@ -18,7 +18,7 @@ results:
   - { value: "−80 %", label: "papel en campo y almacén" }
 stack: [React Native, .NET, PostgreSQL, PostGIS, Business Central, Azure, Power BI]
 duration: 14 meses
-order: 7
+order: 9
 ---
 
 ## Qué construimos

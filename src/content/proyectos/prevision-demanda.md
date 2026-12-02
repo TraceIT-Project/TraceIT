@@ -10,7 +10,7 @@ coverAlt: Portátil con gráficos de análisis de datos en pantalla
 metrics:
   - { value: "−32 %", label: "error de previsión" }
   - { value: "−18 %", label: "stock inmovilizado" }
-challenge: Un fabricante de accesorios para automoción, con miles de referencias y ventas muy estacionales, planificaba compras y producción con una previsión en Excel que solo sabía mantener una persona. El resultado eran roturas de stock en temporada alta, exceso de inventario en las referencias de poca rotación y muchas horas cada mes recalculando cifras.
+challenge: Un fabricante industrial con miles de referencias y ventas muy estacionales planificaba compras y producción con una previsión en Excel que solo sabía mantener una persona. El resultado eran roturas de stock en temporada alta, exceso de inventario en las referencias de poca rotación y muchas horas cada mes recalculando cifras.
 solution: Construimos un sistema de previsión que se alimenta cada noche de las ventas y la producción registradas en Sage 200, entrena modelos por referencia y familia, y publica la previsión a 18 meses en un cuadro de mando y como propuesta de compras y fabricación. Ahora el equipo revisa y ajusta las previsiones en lugar de calcularlas.
 results:
   - { value: "−32 %", label: "error de previsión frente al Excel anterior" }

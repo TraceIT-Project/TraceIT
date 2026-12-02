@@ -18,7 +18,7 @@ results:
   - { value: "Tiempo real", label: "coste actualizado de cada obra" }
 stack: [React, Laravel, MySQL]
 duration: 4 meses
-order: 12
+order: 14
 ---
 
 ## Qué construimos
