@@ -1,7 +1,9 @@
-// Publicación en Cloudflare: solo sirve los archivos estáticos de dist/ (sin servidor)
+// Publicación en Cloudflare: archivos estáticos de dist/ y un Worker mínimo
+// (worker/index.js) que redirige www.traceit.es a traceit.es
 {
   "$schema": "https://unpkg.com/wrangler@4.152.0/config-schema.json",
   "name": "traceit",
+  "main": "worker/index.js",
   "compatibility_date": "2026-10-12",
   // Dirección de pruebas: https://traceit.traceit-web.workers.dev
   "workers_dev": true,
@@ -11,7 +13,11 @@
   ],
   "assets": {
     "directory": "./dist",
+    "binding": "ASSETS",
     // Las rutas que no existen muestran la página 404 propia
-    "not_found_handling": "404-page"
+    "not_found_handling": "404-page",
+    // El Worker solo se ejecuta en las páginas; imágenes, fuentes, CSS y JS
+    // se sirven directamente (no cuentan para el límite de peticiones)
+    "run_worker_first": ["/*", "!/_astro/*", "!/fonts/*", "!/img/*", "!/favicon*", "!/apple-touch-icon.png", "!/site.webmanifest", "!/robots.txt"]
   }
 }

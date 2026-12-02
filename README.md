@@ -34,6 +34,7 @@ src/
   pages/                Una página por archivo (la ruta es el nombre)
   scripts/main.js       Interacciones: menú, animaciones, pestañas, formulario
   styles/global.css     Estilos y variables de diseño
+worker/index.js         Worker de Cloudflare: redirige www a traceit.es
 ```
 
 ## Dónde se edita cada cosa
@@ -103,7 +104,7 @@ Si cambias de proveedor de formularios, de alojamiento o de correo, actualiza el
 
 ## Publicar la web
 
-La web está publicada en **Cloudflare** (Worker `traceit`, solo archivos estáticos, configurado en `wrangler.jsonc`) con el dominio `traceit.es`.
+La web está publicada en **Cloudflare** (Worker `traceit`, configurado en `wrangler.jsonc`) con el dominio `traceit.es`. Sirve los archivos estáticos de `dist/`. El Worker (`worker/index.js`) solo se ejecuta al pedir páginas, no imágenes, fuentes ni scripts, y redirige `www.traceit.es` a `traceit.es` con una redirección permanente (301).
 
 - **Automático:** cada `git push` a `main` compila y publica la web con GitHub Actions (`.github/workflows/deploy.yml`). Necesita el secreto `CLOUDFLARE_API_TOKEN` en el repositorio (token de Cloudflare con la plantilla "Edit Cloudflare Workers").
 - **Manual:** `npm run build` y después `npx wrangler deploy` (con la sesión de Cloudflare iniciada mediante `npx wrangler login`).
@@ -112,17 +113,9 @@ La web está publicada en **Cloudflare** (Worker `traceit`, solo archivos estát
 
 Opción **hosting tradicional** (FTP): ejecuta `npm run build` y sube el contenido de `dist/` a la raíz del dominio. En servidores Apache, añade un `.htaccess` con `ErrorDocument 404 /404.html` para usar la página de error propia.
 
-## Pendiente antes de publicar
+## Textos legales
 
-- [ ] Datos legales reales: razón social, NIF, domicilio y datos registrales (`src/data/site.ts`).
-- [ ] Ajustes del panel de Web3Forms (ver "Formulario de contacto").
-- [x] Clave de Web3Forms (ver arriba).
-- [ ] Sustituir los 6 proyectos de ejemplo por proyectos reales (`src/content/proyectos/`).
-- [ ] Revisar con un asesor los textos legales (aviso legal, privacidad, cookies): son una plantilla orientativa.
-- [ ] Revisar los textos de "Nosotros" (misión, significado del nombre y valores son una propuesta).
-- [x] Email con el dominio propio (`info@traceit.es`) en lugar de Gmail.
-- [ ] Redirigir `www.traceit.es` a `traceit.es` con una regla de redirección de Cloudflare (ahora las dos direcciones sirven la web).
-- [ ] Si se añade analítica (Google Analytics, etc.), actualizar la política de cookies y añadir un banner de consentimiento.
+El aviso legal, la privacidad y la política de cookies (`src/pages/`) describen la web tal como es hoy: sin cookies ni analítica, con Web3Forms, Cloudflare y Hostinger como proveedores. Si eso cambia (por ejemplo, al añadir Google Analytics), hay que actualizar la política de cookies y la de privacidad, añadir un banner de consentimiento y cambiar la fecha de "Última actualización".
 
 ## Créditos
 

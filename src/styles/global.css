@@ -1091,7 +1091,7 @@ ol {
 .tech-strip__label {
   flex: none;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--d-muted);
@@ -1509,7 +1509,7 @@ ol {
 }
 .viz-status__head small {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 400;
   color: var(--muted);
 }
@@ -1659,7 +1659,7 @@ ol {
 }
 .proj__sector {
   font-family: var(--font-mono);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--muted);
@@ -2018,7 +2018,7 @@ ol {
 .sector-panel__label {
   margin-top: 22px;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--muted);
@@ -2355,7 +2355,7 @@ a.contact-item:hover {
   gap: 10px;
   transform: translateX(-50%);
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--d-muted);
@@ -2673,7 +2673,7 @@ a.contact-item:hover {
 }
 .tech-tile__cat {
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--muted);
@@ -2833,7 +2833,7 @@ a.contact-item:hover {
 }
 .facts dt {
   font-family: var(--font-mono);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--muted);
@@ -3271,10 +3271,10 @@ textarea.input {
   font-size: 0.92rem;
 }
 .consent input {
-  width: 20px;
-  height: 20px;
+  width: 24px;
+  height: 24px;
   flex: none;
-  margin: 2px 0 0;
+  margin: 0;
   accent-color: var(--teal-600);
 }
 .consent a {
@@ -3381,7 +3381,7 @@ textarea.input {
 .footer__col h2 {
   margin-bottom: 16px;
   font-family: var(--font-mono);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;
