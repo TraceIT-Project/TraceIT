@@ -11,6 +11,9 @@ export const SITE = {
   // Clave de acceso de https://web3forms.com. Mientras empiece por "TU_",
   // el formulario abre el programa de correo del usuario como alternativa.
   web3formsKey: "fbda6e1f-7269-4671-a83b-8eb2173e6fbf",
+  // Enlace de reservas de Cal.com (p. ej. "https://cal.eu/traceit/30min").
+  // Mientras esté vacío no se muestran los botones de "Reservar reunión".
+  bookingUrl: "",
   legal: {
     razonSocial: "TraceIT Software, S.L.", // PROVISIONAL
     cif: "B00000000", // PROVISIONAL
@@ -32,6 +35,8 @@ export const NAV = [
 export const SERVICE_LINKS = [
   { href: "/servicios/#aplicaciones-web", label: "Aplicaciones web" },
   { href: "/servicios/#apps-moviles", label: "Apps móviles" },
+  { href: "/servicios/#inteligencia-artificial", label: "Inteligencia artificial" },
+  { href: "/servicios/#plataformas-datos", label: "Datos y data warehouse" },
   { href: "/servicios/#intranets", label: "Intranets" },
   { href: "/servicios/#dashboards", label: "Dashboards" },
   { href: "/servicios/#integraciones", label: "Integraciones" },

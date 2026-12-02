@@ -8,6 +8,8 @@ const needs = [
   "Nuevo software a medida",
   "Mejorar un software existente",
   "App móvil",
+  "Inteligencia artificial",
+  "Datos o data warehouse",
   "Intranet o portal",
   "Dashboard o informes",
   "Integración o automatización",
@@ -118,6 +120,12 @@ const needs = [
           <li><strong>Reunión inicial gratuita</strong>Nos cuentas tu caso con calma; nosotros escuchamos y preguntamos.</li>
           <li><strong>Propuesta y presupuesto cerrado</strong>Te enviamos el alcance, el plan por fases y el precio.</li>
         </ol>
+        {SITE.bookingUrl && (
+          <div class="booking">
+            <p><strong>¿Prefieres hablar directamente?</strong> Elige un hueco en nuestra agenda para una videollamada de 30 minutos.</p>
+            <a class="btn btn--primary" href={SITE.bookingUrl} target="_blank" rel="noopener">Reserva una reunión <Icon name="calendar-check" /><span class="sr-only"> (se abre en una pestaña nueva)</span></a>
+          </div>
+        )}
         <div class="direct">
           <a href={`mailto:${SITE.email}`}><Icon name="mail" /> {SITE.email}</a>
           <a href={`tel:${SITE.phoneHref}`}><Icon name="phone" /> {PHONE_TEXT}</a>

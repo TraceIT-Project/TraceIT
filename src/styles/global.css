@@ -2531,6 +2531,24 @@ a.contact-item:hover {
 .glass-panel .viz-status__list {
   color: var(--d-text);
 }
+.glass-panel .viz-ai {
+  margin-top: 12px;
+  color: var(--d-text);
+}
+.glass-panel .mock__kpis + .viz-status__list,
+.glass-panel .viz-ai + .viz-status__list {
+  margin-top: 16px;
+}
+@media (max-width: 1180px) {
+  .viz-ai .mock__row:nth-child(n + 4) {
+    display: none;
+  }
+}
+@media (max-width: 480px) {
+  .glass-panel .mock__kpis + .viz-status__list {
+    display: none;
+  }
+}
 .glass-panel .viz-status__list .icon {
   color: var(--teal-300);
 }
@@ -3071,6 +3089,20 @@ a.contact-item:hover {
   font-family: var(--font-display);
   font-weight: 600;
   color: var(--ink);
+}
+.booking {
+  display: grid;
+  gap: 14px;
+  margin-top: 28px;
+  padding: 20px;
+  border-radius: var(--radius);
+  background: var(--teal-50);
+}
+.booking p {
+  font-size: 0.95rem;
+}
+.booking .btn {
+  justify-self: start;
 }
 .direct {
   display: grid;
@@ -3850,9 +3882,13 @@ textarea.input {
     gap: 10px;
     padding: 14px;
   }
-  .mock__rows,
+  .mock__main .mock__rows,
   .mock__float--b {
     display: none;
+  }
+  .viz-ai .mock__row {
+    grid-template-columns: 52px minmax(0, 1fr) auto;
+    gap: 8px;
   }
   .mock__chart svg {
     height: 92px;
@@ -3958,9 +3994,21 @@ textarea.input {
   .figures {
     grid-template-columns: minmax(0, 1fr);
   }
+  .hide-sm,
+  .viz-ai .mock__row code,
+  .viz-ai .mock__row:nth-child(n + 4) {
+    display: none;
+  }
+  .viz-ai .mock__row {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
 }
 
 @media (max-width: 400px) {
+  .glass-panel .viz-ai + .viz-status__list,
+  .viz-ai .mock__row:nth-child(n + 3) {
+    display: none;
+  }
   .tech-tile,
   .tech-tile--more a {
     gap: 8px;

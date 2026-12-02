@@ -17,7 +17,7 @@ type Service = {
   checklist: string[];
   ideal: string;
   photo?: { src: ImageMetadata; alt: string };
-  viz?: "dashboard" | "flow" | "status";
+  viz?: "dashboard" | "flow" | "status" | "ai" | "data";
 };
 
 const services: Service[] = [
@@ -36,6 +36,22 @@ const services: Service[] = [
     checklist: ["Apps para iOS y Android", "Diseño pensado para el uso diario", "Conexión con tu software y tus datos", "Publicación en App Store y Google Play"],
     ideal: "tu equipo trabaja fuera de la oficina o quieres ofrecer a tus clientes una app propia.",
     photo: { src: appMovil, alt: "Mano sosteniendo un móvil con una aplicación de gráficas delante de un escritorio" },
+  },
+  {
+    id: "inteligencia-artificial",
+    title: "Inteligencia artificial y agentes",
+    text: "Ponemos la IA a trabajar sobre tus procesos reales: agentes que leen correos y documentos, consultan tu ERP y preparan el trabajo para que tu equipo solo tenga que revisar y decidir.",
+    checklist: ["Agentes de IA conectados a tu ERP, tu CRM y tu correo", "Lectura y extracción de datos de facturas, pedidos y contratos", "Asistentes que responden con tu documentación y citan la fuente", "Previsión de ventas y demanda con machine learning"],
+    ideal: "tu equipo pasa horas leyendo, clasificando y tecleando información, o planificas con previsiones hechas a mano.",
+    viz: "ai",
+  },
+  {
+    id: "plataformas-datos",
+    title: "Plataformas de datos y data warehouse",
+    text: "Reunimos los datos de tu ERP, tu CRM, tu tienda online y tus hojas de cálculo en una plataforma única, fiable y documentada, lista para informes, autoservicio e inteligencia artificial.",
+    checklist: ["Data warehouse en la nube: Azure, AWS o Google Cloud", "Cargas automáticas desde ERP, CRM, APIs y ficheros", "Calidad del dato, linaje y catálogo documentado", "Permisos por perfil y modelos listos para Power BI"],
+    ideal: "tus datos están repartidos en varios sistemas, nadie se fía de las cifras o quieres empezar con IA y no sabes si tus datos están preparados.",
+    viz: "data",
   },
   {
     id: "intranets",
@@ -99,14 +115,14 @@ const total = String(services.length).padStart(2, "0");
 
 <Base
   title="Servicios de desarrollo de software a medida · TraceIT"
-  description="Aplicaciones web y móviles, intranets, dashboards, integraciones, modernización, consultoría y mantenimiento: software a medida para tu empresa."
+  description="Software a medida, inteligencia artificial, data warehouse, apps, intranets, dashboards, integraciones y mantenimiento para tu empresa."
   active="servicios"
 >
   <PageHero
     full
     eyebrow="Servicios"
     title="Software a medida, de la idea a producción"
-    lead="Diseñamos, desarrollamos y mantenemos software para empresas. Podemos encargarnos de un proyecto completo o de una parte concreta: tú eliges por dónde empezar."
+    lead="Diseñamos, desarrollamos y mantenemos software, plataformas de datos y soluciones de inteligencia artificial para empresas. Podemos encargarnos de un proyecto completo o de una parte concreta: tú eliges por dónde empezar."
   >
     <ul class="chips">
       {services.map((s) => <li><a class="chip" href={`#${s.id}`}>{s.title}</a></li>)}
@@ -158,6 +174,35 @@ const total = String(services.length).padStart(2, "0");
                       <g class="node"><rect x="208" y="137" width="88" height="26" rx="7"></rect><text x="252" y="154">Tienda online</text></g>
                     </svg>
                   </div>
+                </div>
+              )}
+              {s.viz === "ai" && (
+                <div class="glass-panel">
+                  <div class="mock__head"><strong>Correos de hoy</strong><span class="hide-sm">Clasificados por IA</span></div>
+                  <div class="mock__rows viz-ai">
+                    <div class="mock__row"><code>Pedido</code><span>Ferretería Norte · 14 líneas</span><span class="status status--ok">Registrado</span></div>
+                    <div class="mock__row"><code>Plazo</code><span>¿Cuándo llega el pedido 2318?</span><span class="status status--ok">Respondido</span></div>
+                    <div class="mock__row"><code>Técnica</code><span>Compatibilidad del modelo X-40</span><span class="status status--info">Para revisar</span></div>
+                    <div class="mock__row"><code>Factura</code><span>Proveedor · 3 páginas</span><span class="status status--mute">Leyendo…</span></div>
+                  </div>
+                  <ul class="viz-status__list">
+                    <li><Icon name="sparkle" /> Borrador de respuesta listo, con 2 fuentes citadas</li>
+                  </ul>
+                </div>
+              )}
+              {s.viz === "data" && (
+                <div class="glass-panel">
+                  <div class="mock__head"><strong>Plataforma de datos</strong><span>Todas las cargas al día</span></div>
+                  <div class="mock__kpis" style="margin-top:12px">
+                    <div class="kpi"><small>Tablas</small><b>1.240</b><em>▲ 38 nuevas</em></div>
+                    <div class="kpi"><small>Calidad</small><b>99,2 %</b><em>▲ 0,6 pts</em></div>
+                    <div class="kpi"><small>Frescura</small><b>5 min</b><em>▲ en plazo</em></div>
+                  </div>
+                  <ul class="viz-status__list">
+                    <li><Icon name="database" /> Ventas · cargado hace 4 min</li>
+                    <li><Icon name="database" /> Stock · cargado hace 6 min</li>
+                    <li><Icon name="circle-check" /> Finanzas · tests de calidad superados</li>
+                  </ul>
                 </div>
               )}
               {s.viz === "status" && (

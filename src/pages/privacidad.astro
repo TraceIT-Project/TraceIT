@@ -18,6 +18,9 @@ const L = SITE.legal;
 
   <h2>2. Qué datos tratamos</h2>
   <p><strong>Datos que nos facilitas.</strong> A través del formulario de contacto o por email: nombre, empresa, email, teléfono, el tipo de servicio que te interesa y el contenido de tu mensaje. El nombre, el email y el mensaje son obligatorios; sin ellos no podemos responderte. Te pedimos que no incluyas datos especialmente protegidos, como datos de salud.</p>
+  {SITE.bookingUrl && (
+    <p><strong>Reservas de reuniones.</strong> Si reservas una reunión desde nuestra web, la herramienta de reservas recoge tu nombre, tu email y, si lo indicas, el motivo de la reunión, para enviarte la confirmación y el enlace de la videollamada.</p>
+  )}
   <p><strong>Datos técnicos de navegación.</strong> Como cualquier servidor web, el de este sitio recibe datos técnicos de cada visita, como la dirección IP y el tipo de navegador, que se usan solo para entregar la página y protegerla frente a ataques. No los usamos para identificarte ni para analizar tu navegación.</p>
   <p>Este sitio está dirigido a empresas y profesionales. Si eres menor de 14 años, no nos envíes tus datos.</p>
 
@@ -31,7 +34,7 @@ const L = SITE.legal;
 
   <h2>4. Legitimación</h2>
   <ul>
-    <li><strong>Formulario y email:</strong> tu consentimiento, que otorgas al enviar el formulario (artículo 6.1.a del RGPD), y, en su caso, la aplicación de medidas precontractuales a petición tuya (artículo 6.1.b del RGPD). Puedes retirar tu consentimiento en cualquier momento, sin que afecte a la licitud del tratamiento anterior.</li>
+    <li><strong>{SITE.bookingUrl ? "Formulario, email y reservas de reuniones" : "Formulario y email"}:</strong> tu consentimiento, que otorgas al enviar el formulario (artículo 6.1.a del RGPD), y, en su caso, la aplicación de medidas precontractuales a petición tuya (artículo 6.1.b del RGPD). Puedes retirar tu consentimiento en cualquier momento, sin que afecte a la licitud del tratamiento anterior.</li>
     <li><strong>Datos técnicos de navegación:</strong> nuestro interés legítimo en mantener el sitio web seguro y disponible (artículo 6.1.f del RGPD).</li>
   </ul>
 
@@ -44,6 +47,9 @@ const L = SITE.legal;
     <li><strong>Web3Forms (Web3Creative):</strong> recibe los mensajes del formulario de contacto y nos los reenvía por email. Puede tratar los datos fuera del Espacio Económico Europeo; en ese caso, la transferencia se ampara en las garantías del artículo 46 del RGPD, como las cláusulas contractuales tipo aprobadas por la Comisión Europea.</li>
     <li><strong>Cloudflare, Inc. (Estados Unidos):</strong> alojamiento y entrega del sitio web. Trata los datos técnicos de navegación y está adherida al Marco de Privacidad de Datos UE-EE. UU., reconocido por la Comisión Europea como garantía adecuada.</li>
     <li><strong>Hostinger International Ltd. (Chipre, Unión Europea):</strong> servicio de correo electrónico en el que recibimos y respondemos tus mensajes.</li>
+    {SITE.bookingUrl && (
+      <li><strong>Cal.com:</strong> gestión de las reservas de reuniones. Usamos su versión europea, con los datos alojados en la Unión Europea.</li>
+    )}
   </ul>
 
   <h2>7. Tus derechos</h2>

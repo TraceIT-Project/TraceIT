@@ -42,6 +42,7 @@ worker/index.js         Worker de Cloudflare: redirige www a traceit.es
 | Qué                                                            | Dónde                                         |
 | -------------------------------------------------------------- | --------------------------------------------- |
 | Email, teléfono, LinkedIn, datos legales, clave del formulario | `src/data/site.ts` (`SITE`)                   |
+| Enlace de reservas de reuniones (Cal.com)                      | `src/data/site.ts` (`SITE.bookingUrl`)        |
 | Menú y enlaces de servicios del pie                            | `src/data/site.ts` (`NAV`, `SERVICE_LINKS`)   |
 | Tecnologías (carrusel de la portada y sección de Servicios)    | `src/data/site.ts` (`TECH`)                   |
 | Proyectos                                                      | `src/content/proyectos/*.md`                  |

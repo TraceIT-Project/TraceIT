@@ -13,7 +13,12 @@ import { SITE, PHONE_TEXT } from "../data/site";
         <p class="eyebrow">Hablemos</p>
         <h2 class="h2" id="cta-title">¿Tienes un proceso que podría funcionar mejor?</h2>
         <p class="lead">Cuéntanoslo. La primera reunión es gratuita y sin compromiso, y tendrás respuesta en menos de 24 horas.</p>
-        <div class="hero__actions"><a class="btn btn--primary" href="/contacto/">Cuéntanos tu proyecto <Icon name="arrow-right" /></a></div>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="/contacto/">Cuéntanos tu proyecto <Icon name="arrow-right" /></a>
+          {SITE.bookingUrl && (
+            <a class="btn btn--ghost" href={SITE.bookingUrl} target="_blank" rel="noopener">Reserva una reunión <Icon name="calendar-check" /><span class="sr-only"> (se abre en una pestaña nueva)</span></a>
+          )}
+        </div>
       </div>
       <div class="contact-list">
         <a class="contact-item" href={`mailto:${SITE.email}`}><span class="icon-box"><Icon name="mail" /></span><span><small>Escríbenos</small><b>{SITE.email}</b></span></a>
