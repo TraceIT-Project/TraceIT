@@ -116,7 +116,7 @@ Opción **hosting tradicional** (FTP): ejecuta `npm run build` y sube el conteni
 
 ## Textos legales
 
-El aviso legal, la privacidad y la política de cookies (`src/pages/`) describen la web tal como es hoy: sin cookies ni analítica, con Web3Forms, Cloudflare y Hostinger como proveedores. Si eso cambia (por ejemplo, al añadir Google Analytics), hay que actualizar la política de cookies y la de privacidad, añadir un banner de consentimiento y cambiar la fecha de "Última actualización".
+El aviso legal, la privacidad y la política de cookies (`src/pages/`) describen la web tal como es hoy: sin cookies ni analítica, con Web3Forms, Cloudflare, Hostinger, Cal.com y Google (Calendar y Meet, para las reuniones reservadas) como proveedores. Si eso cambia (por ejemplo, al añadir Google Analytics), hay que actualizar la política de cookies y la de privacidad, añadir un banner de consentimiento y cambiar la fecha de "Última actualización".
 
 ## Créditos
 

@@ -15,7 +15,6 @@ Solo lo que falta por hacer. Al terminar una tarea, bórrala de esta lista.
 - [ ] **Revisión legal**: que un asesor revise el aviso legal, la privacidad y las cookies (son una plantilla orientativa).
 - [ ] **Textos de «Nosotros»**: confirmar que la misión, el significado del nombre y los valores os representan.
 
-- [ ] **Reserva de reuniones (Cal.com):** crear la cuenta en la versión europea (<https://app.cal.eu>) con `info@traceit.es`, conectar el calendario, crear un evento de 30 minutos con videollamada y pasar el enlace para ponerlo en `bookingUrl` (`src/data/site.ts`). Al activarlo aparecen los botones en la web y Cal.com en la política de privacidad; hay que cambiar la fecha de «Última actualización» de la privacidad.
 
 ## Después del lanzamiento
 

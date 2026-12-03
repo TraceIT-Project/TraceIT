@@ -11,9 +11,9 @@ export const SITE = {
   // Clave de acceso de https://web3forms.com. Mientras empiece por "TU_",
   // el formulario abre el programa de correo del usuario como alternativa.
   web3formsKey: "fbda6e1f-7269-4671-a83b-8eb2173e6fbf",
-  // Enlace de reservas de Cal.com (p. ej. "https://cal.eu/traceit/30min").
-  // Mientras esté vacío no se muestran los botones de "Reservar reunión".
-  bookingUrl: "",
+  // Enlace de reservas de Cal.com. Si se vacía, desaparecen los botones de
+  // "Reserva una reunión" y la mención a Cal.com en la política de privacidad.
+  bookingUrl: "https://cal.com/traceit/30min",
   legal: {
     razonSocial: "TraceIT Software, S.L.", // PROVISIONAL
     cif: "B00000000", // PROVISIONAL
