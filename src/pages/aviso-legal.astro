@@ -14,7 +14,7 @@ const L = SITE.legal;
       <tr><th scope="row">NIF</th><td>{L.cif}</td></tr>
       <tr><th scope="row">Domicilio</th><td>{L.domicilio}</td></tr>
       <tr><th scope="row">Email</th><td><a href={`mailto:${SITE.email}`}>{SITE.email}</a></td></tr>
-      <tr><th scope="row">Teléfono</th><td>{PHONE_TEXT}</td></tr>
+      {SITE.phone && <tr><th scope="row">Teléfono</th><td>{PHONE_TEXT}</td></tr>}
       <tr><th scope="row">Datos registrales</th><td>{L.registro}</td></tr>
     </tbody>
   </table>

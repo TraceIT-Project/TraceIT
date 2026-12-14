@@ -128,7 +128,7 @@ const needs = [
         )}
         <div class="direct">
           <a href={`mailto:${SITE.email}`}><Icon name="mail" /> {SITE.email}</a>
-          <a href={`tel:${SITE.phoneHref}`}><Icon name="phone" /> {PHONE_TEXT}</a>
+          {SITE.phone && <a href={`tel:${SITE.phoneHref}`}><Icon name="phone" /> {PHONE_TEXT}</a>}
           <a href={SITE.linkedin} target="_blank" rel="noopener"><Icon name="linkedin" /> LinkedIn</a>
           <p><Icon name="map-pin" /> Málaga · En remoto en España y Latinoamérica</p>
         </div>

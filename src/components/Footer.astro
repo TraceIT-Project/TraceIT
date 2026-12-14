@@ -33,7 +33,7 @@ const year = new Date().getFullYear();
         <h2>Contacto</h2>
         <ul>
           <li><a href={`mailto:${SITE.email}`}><Icon name="mail" /> {SITE.email}</a></li>
-          <li><a href={`tel:${SITE.phoneHref}`}><Icon name="phone" /> {PHONE_TEXT}</a></li>
+          {SITE.phone && <li><a href={`tel:${SITE.phoneHref}`}><Icon name="phone" /> {PHONE_TEXT}</a></li>}
           <li><span><Icon name="map-pin" /> Málaga, España</span></li>
         </ul>
       </div>

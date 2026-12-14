@@ -4,6 +4,7 @@ Solo lo que falta por hacer. Al terminar una tarea, bórrala de esta lista.
 
 ## Antes del lanzamiento
 
+- [ ] **Teléfono oficial de la empresa**: cuando lo tengáis, ponerlo en `phone` y `phoneHref` de `src/data/site.ts`. Mientras estén vacíos, la web no muestra ningún teléfono (pie, bloque «Hablemos», contacto, aviso legal y datos para Google).
 - [ ] **Datos legales de la S.L.** en `src/data/site.ts` (`SITE.legal`): razón social exacta, NIF, domicilio social y datos del Registro Mercantil de Málaga (tomo, folio, hoja e inscripción). Ahora hay datos inventados y salen en el aviso legal, la privacidad y el formulario.
 - [ ] **Proyectos de ejemplo** (`src/content/proyectos/`): los 16 son inventados (10 de ellos inspirados en propuestas y oportunidades reales, sin datos que identifiquen a ningún cliente) pero se presentan como trabajos reales, con resultados concretos. Hay que sustituirlos por proyectos reales, presentarlos como «casos tipo» sin cifras de resultados u ocultarlos hasta tenerlos. Afecta también a los textos de la portada («Algunos de los proyectos que hemos desarrollado…») y de la página Proyectos («Trabajamos con acuerdos de confidencialidad…»).
 - [ ] **Panel de Web3Forms** (Settings del formulario):

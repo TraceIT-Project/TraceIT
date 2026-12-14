@@ -29,7 +29,7 @@ const organization = {
   logo: `${SITE.url}/img/logo.svg`,
   image: ogImage,
   email: SITE.email,
-  telephone: SITE.phoneHref,
+  telephone: SITE.phoneHref || undefined,
   address: { "@type": "PostalAddress", addressLocality: "Málaga", addressRegion: "Andalucía", addressCountry: "ES" },
   areaServed: [
     { "@type": "Country", name: "España" },

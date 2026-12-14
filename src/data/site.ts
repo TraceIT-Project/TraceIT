@@ -5,8 +5,10 @@ export const SITE = {
   name: "TraceIT",
   url: "https://traceit.es",
   email: "info@traceit.es",
-  phone: "+34 640 29 28 13",
-  phoneHref: "+34640292813",
+  // Teléfono oficial de la empresa (p. ej. "+34 951 00 00 00" y "+34951000000").
+  // Mientras esté vacío no se muestra en ninguna parte de la web.
+  phone: "",
+  phoneHref: "",
   linkedin: "https://www.linkedin.com/company/traceit-agency/",
   // Clave de acceso de https://web3forms.com. Mientras empiece por "TU_",
   // el formulario abre el programa de correo del usuario como alternativa.

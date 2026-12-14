@@ -22,7 +22,7 @@ import { SITE, PHONE_TEXT } from "../data/site";
       </div>
       <div class="contact-list">
         <a class="contact-item" href={`mailto:${SITE.email}`}><span class="icon-box"><Icon name="mail" /></span><span><small>Escríbenos</small><b>{SITE.email}</b></span></a>
-        <a class="contact-item" href={`tel:${SITE.phoneHref}`}><span class="icon-box"><Icon name="phone" /></span><span><small>Llámanos</small><b>{PHONE_TEXT}</b></span></a>
+        {SITE.phone && <a class="contact-item" href={`tel:${SITE.phoneHref}`}><span class="icon-box"><Icon name="phone" /></span><span><small>Llámanos</small><b>{PHONE_TEXT}</b></span></a>}
         <div class="contact-item"><span class="icon-box"><Icon name="map-pin" /></span><span><small>Dónde estamos</small><b>Málaga · En remoto en España y Latinoamérica</b></span></div>
       </div>
     </div>
