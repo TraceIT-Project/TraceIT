@@ -46,6 +46,7 @@ worker/index.js         Worker de Cloudflare: redirige www a traceit.es
 | Menú y enlaces de servicios del pie                            | `src/data/site.ts` (`NAV`, `SERVICE_LINKS`)   |
 | Tecnologías (carrusel de la portada y sección de Servicios)    | `src/data/site.ts` (`TECH`)                   |
 | Proyectos                                                      | `src/content/proyectos/*.md`                  |
+| Formación en IA (niveles, temarios, casos, preguntas)          | `src/data/formacion.ts`                       |
 | Sectores de la portada                                         | `src/components/Sectors.astro`                |
 | Preguntas frecuentes                                           | `src/pages/index.astro` (`faqs`)              |
 | Textos de cada página                                          | `src/pages/*.astro`                           |

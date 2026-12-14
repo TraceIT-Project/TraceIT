@@ -12,9 +12,11 @@ interface Props {
   cta?: boolean;
   noindex?: boolean;
   jsonLd?: Record<string, unknown>[];
+  /** Textos propios para el bloque "Hablemos" del final */
+  ctaText?: { title?: string; lead?: string; button?: string };
 }
 
-const { title, description, active, cta = true, noindex = false, jsonLd = [] } = Astro.props;
+const { title, description, active, cta = true, noindex = false, jsonLd = [], ctaText = {} } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const ogImage = new URL("/img/og-image.jpg", Astro.site).href;
 
@@ -82,7 +84,7 @@ const organization = {
     <Header active={active} />
     <main id="main">
       <slot />
-      {cta && <Cta />}
+      {cta && <Cta {...ctaText} />}
     </main>
     <Footer />
     <script src="../scripts/main.js"></script>

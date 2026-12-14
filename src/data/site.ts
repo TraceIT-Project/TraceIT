@@ -30,6 +30,7 @@ export const PHONE_TEXT = SITE.phone.replaceAll(" ", "\u00A0");
 export const NAV = [
   { id: "servicios", href: "/servicios/", label: "Servicios" },
   { id: "proyectos", href: "/proyectos/", label: "Proyectos" },
+  { id: "formacion", href: "/formacion/", label: "Formación" },
   { id: "proceso", href: "/como-trabajamos/", label: "Cómo trabajamos" },
   { id: "nosotros", href: "/nosotros/", label: "Nosotros" },
 ];
@@ -39,6 +40,7 @@ export const SERVICE_LINKS = [
   { href: "/servicios/#apps-moviles", label: "Apps móviles" },
   { href: "/servicios/#inteligencia-artificial", label: "Inteligencia artificial" },
   { href: "/servicios/#plataformas-datos", label: "Datos y data warehouse" },
+  { href: "/formacion/", label: "Formación en IA" },
   { href: "/servicios/#intranets", label: "Intranets" },
   { href: "/servicios/#dashboards", label: "Dashboards" },
   { href: "/servicios/#integraciones", label: "Integraciones" },

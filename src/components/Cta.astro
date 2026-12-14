@@ -2,6 +2,17 @@
 import Icon from "./Icon.astro";
 import TraceMark from "./TraceMark.astro";
 import { SITE, PHONE_TEXT } from "../data/site";
+
+interface Props {
+  title?: string;
+  lead?: string;
+  button?: string;
+}
+const {
+  title = "¿Tienes un proceso que podría funcionar mejor?",
+  lead = "Cuéntanoslo. La primera reunión es gratuita y sin compromiso, y tendrás respuesta en menos de 24 horas.",
+  button = "Cuéntanos tu proyecto",
+} = Astro.props;
 ---
 
 <section class="section cta-section" aria-labelledby="cta-title">
@@ -11,10 +22,10 @@ import { SITE, PHONE_TEXT } from "../data/site";
       <TraceMark />
       <div>
         <p class="eyebrow">Hablemos</p>
-        <h2 class="h2" id="cta-title">¿Tienes un proceso que podría funcionar mejor?</h2>
-        <p class="lead">Cuéntanoslo. La primera reunión es gratuita y sin compromiso, y tendrás respuesta en menos de 24 horas.</p>
+        <h2 class="h2" id="cta-title">{title}</h2>
+        <p class="lead">{lead}</p>
         <div class="hero__actions">
-          <a class="btn btn--primary" href="/contacto/">Cuéntanos tu proyecto <Icon name="arrow-right" /></a>
+          <a class="btn btn--primary" href="/contacto/">{button} <Icon name="arrow-right" /></a>
           {SITE.bookingUrl && (
             <a class="btn btn--ghost" href={SITE.bookingUrl} target="_blank" rel="noopener">Reserva una reunión <Icon name="calendar-check" /><span class="sr-only"> (se abre en una pestaña nueva)</span></a>
           )}
