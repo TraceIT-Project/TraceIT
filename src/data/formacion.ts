@@ -26,27 +26,27 @@ export const LEVELS: Level[] = [
     id: "nivel-1",
     tag: "Básico",
     title: "Primeros pasos con la IA",
-    short: "Para toda la plantilla, sin experiencia. Qué es la IA y cómo usarla bien.",
+    short: "Para toda la plantilla, sin experiencia previa. Qué es la IA y cómo usarla bien.",
     intro: "La base para que todo tu equipo use la IA con criterio y seguridad desde el primer día.",
     hours: 4,
     sessions: "2 sesiones de 2 horas",
     learn: [
       ["Qué es la IA generativa", "Qué puede hacer y qué no, explicado sin tecnicismos y con ejemplos de tu sector."],
       ["Las herramientas principales", "ChatGPT, Claude, Microsoft Copilot y Gemini: cómo empezar y en qué se diferencian."],
-      ["Cómo pedirle las cosas", "Instrucciones claras, contexto y ejemplos: la diferencia entre una respuesta mala y una útil."],
+      ["Cómo pedirle lo que necesitas", "Instrucciones claras (prompts), contexto y ejemplos: la diferencia entre una respuesta mediocre y una útil."],
       ["Tareas del día a día", "Redactar y corregir correos, resumir textos, traducir y preparar ideas en minutos."],
-      ["Revisar lo que responde", "Detectar errores e información inventada, y comprobar los datos antes de usarlos."],
+      ["Revisar sus respuestas", "Detectar errores e información inventada, y comprobar los datos antes de usarlos."],
       ["Uso seguro y responsable", "Qué datos no introducir nunca, RGPD y nociones del Reglamento Europeo de IA."],
     ],
     audience: "Toda la plantilla: administración, comercial, atención al cliente, operaciones y dirección. Ideal como primera formación común para toda la empresa.",
     requirements: "Ninguno. Basta con saber usar un ordenador y un navegador.",
-    outcomes: ["Usar la IA con soltura", "Escribir peticiones claras", "Detectar respuestas erróneas", "Saber qué datos no compartir"],
-    includes: ["Guía rápida de bolsillo", "Plantillas de peticiones", "Certificado y registro de asistencia (art. 4 del Reglamento de IA)", "30 días de soporte"],
+    outcomes: ["Usar la IA con soltura", "Escribir peticiones claras", "Detectar respuestas erróneas", "Evitar compartir datos sensibles"],
+    includes: ["Guía rápida de bolsillo", "Plantillas de peticiones", "Certificado y registro de asistencia", "30 días de soporte"],
     program: [
       {
         label: "Sesión 1 · 2 horas",
         title: "Entender la IA y empezar a usarla",
-        items: ["Qué es la IA generativa y cómo funciona un chat de IA", "Recorrido por ChatGPT, Claude, Copilot y Gemini", "Crear la cuenta y primera conversación guiada", "Cómo pedir las cosas: tarea, contexto y formato", "Práctica: redactar y mejorar un correo real"],
+        items: ["Qué es la IA generativa y cómo funciona un chat de IA", "Recorrido por ChatGPT, Claude, Copilot y Gemini", "Creación de la cuenta y primera conversación guiada", "Cómo pedirle lo que necesitas: tarea, contexto y formato", "Práctica: redactar y mejorar un correo real"],
       },
       {
         label: "Sesión 2 · 2 horas",
@@ -62,34 +62,34 @@ export const LEVELS: Level[] = [
       ["Operaciones", "Convertir notas sueltas en un procedimiento paso a paso."],
       ["Dirección", "Resumir un informe de 20 páginas en cinco puntos clave."],
     ],
-    needs: ["Lista de asistentes y su puesto", "Una cuenta por persona (vale la gratuita)", "Ordenador con conexión, cámara y micrófono"],
+    needs: ["Lista de participantes y su puesto", "Una cuenta por persona (vale la gratuita)", "Ordenador con conexión, cámara y micrófono"],
   },
   {
     n: 2,
     id: "nivel-2",
     tag: "Intermedio",
     title: "La IA en tu puesto de trabajo",
-    short: "Para quien ya la ha probado: documentos, Excel, correo y Copilot en su puesto.",
+    short: "Para quienes ya han probado la IA y quieren aplicarla a documentos, Excel, correo y Copilot.",
     intro: "Para pasar de probar la IA a usarla cada día en las tareas reales de cada puesto.",
     hours: 8,
     sessions: "4 sesiones de 2 horas",
     learn: [
-      ["Peticiones bien estructuradas", "Rol, tarea, contexto y formato. Cómo iterar hasta obtener exactamente lo que necesitas."],
-      ["Trabajar con documentos", "Resumir, comparar y extraer datos de PDF, Word, contratos y presupuestos en segundos."],
+      ["Peticiones bien estructuradas", "Rol, tarea, contexto y formato. Cómo afinar la respuesta hasta obtener lo que necesitas."],
+      ["Trabajar con documentos", "Resumir, comparar y extraer datos de contratos, presupuestos y otros documentos en PDF o Word."],
       ["Excel y datos con IA", "Analizar tablas, crear fórmulas, detectar tendencias y generar gráficos."],
       ["Copilot en Microsoft 365", "Word, Excel, Outlook, PowerPoint y Teams. Alternativa: Gemini en Google Workspace."],
       ["Informes y presentaciones", "De unas notas sueltas a un informe, una presentación o contenido para redes."],
-      ["Proyectos y plantillas propias", "Proyectos para el trabajo recurrente y una biblioteca de peticiones por departamento."],
+      ["Proyectos y plantillas propias", "Organizar el trabajo recurrente en proyectos y crear una biblioteca de peticiones por departamento."],
     ],
     audience: "Personas que ya han usado alguna IA y quieren aplicarla a su trabajo: administración, finanzas, RR. HH., comercial, marketing y atención al cliente.",
-    requirements: "Nivel 1 o uso ocasional de IA. Las funciones completas de Copilot requieren licencia de Microsoft 365 Copilot.",
-    outcomes: ["Ahorrar tiempo cada semana", "Usar la IA con sus documentos", "Usar Copilot en sus programas", "Reutilizar sus mejores peticiones"],
-    includes: ["Ejercicios con tus documentos", "Biblioteca de peticiones por área", "Certificado y registro de asistencia (art. 4 del Reglamento de IA)", "30 días de soporte"],
+    requirements: "Nivel 1 o uso ocasional de IA. Las funciones completas de Copilot requieren una licencia de Microsoft 365 Copilot.",
+    outcomes: ["Ahorrar tiempo en sus tareas", "Usar la IA con sus documentos", "Usar Copilot en sus programas", "Reutilizar sus mejores peticiones"],
+    includes: ["Ejercicios con tus documentos", "Biblioteca de peticiones por área", "Certificado y registro de asistencia", "30 días de soporte"],
     program: [
       {
         label: "Sesión 1 · 2 horas",
         title: "Peticiones que funcionan",
-        items: ["Estructura: rol, tarea, contexto y formato", "Dar ejemplos y pedir varias versiones", "Iterar y corregir sobre la respuesta", "Crear plantillas reutilizables"],
+        items: ["Estructura: rol, tarea, contexto y formato", "Dar ejemplos y pedir varias versiones", "Afinar y corregir la respuesta", "Crear plantillas reutilizables"],
       },
       {
         label: "Sesión 2 · 2 horas",
@@ -115,15 +115,15 @@ export const LEVELS: Level[] = [
       ["Atención al cliente", "Respuestas tipo a partir de las preguntas más frecuentes."],
       ["Dirección", "Analizar las ventas del trimestre en cinco diapositivas."],
     ],
-    needs: ["Lista de asistentes y su puesto", "Acceso a las herramientas y licencias", "Documentos de ejemplo sin datos sensibles"],
+    needs: ["Lista de participantes y su puesto", "Acceso a las herramientas y licencias", "Documentos de ejemplo sin datos sensibles"],
   },
   {
     n: 3,
     id: "nivel-3",
     tag: "Avanzado",
     title: "Asistentes y automatización",
-    short: "Para usuarios clave. Asistentes propios y tareas automatizadas sin programar.",
-    intro: "Crear asistentes propios y automatizar tareas repetitivas sin escribir código.",
+    short: "Para usuarios clave que quieren crear asistentes y automatizar tareas sin programar.",
+    intro: "Para crear asistentes propios y automatizar tareas repetitivas sin escribir código.",
     hours: 16,
     sessions: "8 sesiones de 2 horas",
     learn: [
@@ -131,13 +131,13 @@ export const LEVELS: Level[] = [
       ["Automatizar sin programar", "Conectar correo, formularios, hojas de cálculo y CRM con Power Automate, Make o n8n."],
       ["Flujos de varios pasos", "De un correo entrante a una tarea, o de un formulario a un informe, sin trabajo manual."],
       ["Investigación en profundidad", "Usar los modos de investigación de la IA para estudios de mercado, competencia y proveedores."],
-      ["Calidad y ahorro medibles", "Evaluar respuestas, fijar revisiones humanas y calcular el tiempo que se gana."],
+      ["Calidad y ahorro medibles", "Evaluar respuestas, fijar revisiones humanas y calcular el tiempo que se ahorra."],
       ["Normas de uso en la empresa", "Política de uso de IA, herramientas autorizadas y responsabilidades de cada uno."],
     ],
-    audience: "Usuarios clave y responsables de área que harán de referentes de IA en su departamento.",
+    audience: "Usuarios clave y responsables de área que serán los referentes de IA en su departamento.",
     requirements: "Nivel 2 o uso diario de IA. No hace falta programar. Algunas herramientas requieren licencia de pago.",
     outcomes: ["Montar un asistente o un flujo", "Elegir qué procesos automatizar", "Apoyar a sus compañeros", "Proponer normas de uso de IA"],
-    includes: ["Proyecto sobre un proceso real", "Plantilla de política de uso de IA", "Certificado y registro de asistencia (art. 4 del Reglamento de IA)", "30 días de soporte"],
+    includes: ["Proyecto sobre un proceso real", "Plantilla de política de uso de IA", "Certificado y registro de asistencia", "30 días de soporte"],
     program: [
       {
         label: "Sesiones 1 y 2 · 4 horas",
@@ -168,19 +168,19 @@ export const LEVELS: Level[] = [
       ["Atención al cliente", "Clasificar las consultas entrantes y proponer la respuesta."],
       ["Dirección", "Informe semanal automático con los indicadores clave."],
     ],
-    needs: ["Asistentes y proceso que quiere mejorar cada uno", "Acceso a las herramientas y licencias", "Documentos de ejemplo sin datos sensibles"],
+    needs: ["Lista de participantes y el proceso que quiere mejorar cada uno", "Acceso a las herramientas y licencias", "Documentos de ejemplo sin datos sensibles"],
   },
   {
     n: 4,
     id: "nivel-4",
     tag: "Experto",
     title: "IA a medida para tu empresa",
-    short: "Para perfiles técnicos. APIs, agentes e IA conectada a los datos de la empresa.",
-    intro: "Integrar la IA en las aplicaciones, los datos y los sistemas de la empresa, de forma segura.",
+    short: "Para perfiles técnicos: APIs, agentes e IA conectada a los datos de la empresa.",
+    intro: "Para integrar de forma segura la IA en las aplicaciones, los datos y los sistemas de la empresa.",
     hours: 16,
     sessions: "8 sesiones de 2 horas",
     learn: [
-      ["Cómo funcionan los modelos", "Tokens, contexto, costes y cómo elegir el modelo adecuado para cada caso."],
+      ["Cómo funcionan los modelos", "Tokens, contexto, costes y cómo elegir el más adecuado para cada caso."],
       ["APIs de IA", "Integrar OpenAI, Anthropic, Google o Azure OpenAI en aplicaciones y procesos propios."],
       ["IA con los datos de la empresa", "RAG: que la IA responda con tus documentos, manuales y bases de datos, citando la fuente."],
       ["Agentes conectados", "Agentes que consultan y actúan sobre el ERP, el CRM o bases de datos mediante herramientas y MCP."],
@@ -188,14 +188,14 @@ export const LEVELS: Level[] = [
       ["Del piloto a producción", "Evaluación, costes, monitorización y obligaciones del Reglamento Europeo de IA."],
     ],
     audience: "Equipos de IT, desarrollo y datos, y responsables de proyectos de IA o de transformación digital.",
-    requirements: "Programación (Python o JavaScript) y bases de datos. Recomendable haber hecho el Nivel 3.",
-    outcomes: ["Construir un prototipo funcional", "Elegir entre comprar o desarrollar", "Estimar costes y riesgos", "Planificar la implantación"],
-    includes: ["Prototipo sobre un caso real", "Hoja de ruta de implantación", "Certificado y registro de asistencia (art. 4 del Reglamento de IA)", "30 días de soporte técnico"],
+    requirements: "Saber programar (Python o JavaScript) y manejar bases de datos. Recomendable haber hecho el Nivel 3.",
+    outcomes: ["Construir un prototipo funcional", "Decidir entre comprar y desarrollar", "Estimar costes y riesgos", "Planificar la implantación"],
+    includes: ["Prototipo sobre un caso real", "Hoja de ruta de implantación", "Certificado y registro de asistencia", "30 días de soporte técnico"],
     program: [
       {
         label: "Sesiones 1 y 2 · 4 horas",
         title: "Modelos y APIs",
-        items: ["Tokens, contexto y coste de los modelos", "Elegir modelo por calidad, latencia y precio", "APIs de OpenAI, Anthropic, Google y Azure", "Salidas estructuradas y llamadas a funciones"],
+        items: ["Tokens, contexto y coste de los modelos", "Elegir el modelo por calidad, latencia y precio", "APIs de OpenAI, Anthropic, Google y Azure", "Salidas estructuradas y llamadas a funciones"],
       },
       {
         label: "Sesiones 3 y 4 · 4 horas",
@@ -221,13 +221,13 @@ export const LEVELS: Level[] = [
       ["Operaciones", "Agente que consulta el stock y los pedidos en la base de datos."],
       ["Dirección", "Preguntas en lenguaje natural sobre los datos de ventas."],
     ],
-    needs: ["Asistentes y su perfil técnico", "Entorno de desarrollo y claves de API", "Un caso real para el prototipo"],
+    needs: ["Lista de participantes y su perfil técnico", "Entorno de desarrollo y claves de API", "Un caso real para el prototipo"],
   },
 ];
 
 // Qué nivel necesita cada persona
 export const PATHS: [string, string, string][] = [
-  ["Toda la plantilla, dirección incluida", "Nivel 1", "Usar la IA con criterio y acreditar la formación que exige el art. 4 del Reglamento de IA"],
+  ["Toda la plantilla, dirección incluida", "Nivel 1", "Usar la IA con criterio y seguridad en el día a día"],
   ["Equipos de oficina y atención al cliente", "Nivel 1 → 2", "Ahorrar tiempo en las tareas de cada puesto"],
   ["Responsables de área y referentes de IA", "Nivel 2 → 3", "Crear asistentes y automatizar procesos"],
   ["IT, desarrollo y datos", "Nivel 3 → 4", "Integrar la IA en los sistemas de la empresa"],
@@ -237,24 +237,24 @@ export const PATHS: [string, string, string][] = [
 export const METHOD: [string, string, string][] = [
   ["scan-search", "Diagnóstico", "Reunión con dirección y cuestionario previo para situar a cada persona en su nivel."],
   ["monitor-smartphone", "Formación práctica", "Sesiones online en directo, con casos reales y documentos de tu negocio."],
-  ["life-buoy", "Acompañamiento", "30 días de soporte para resolver dudas cuando el equipo ya la está usando."],
+  ["life-buoy", "Acompañamiento", "30 días de soporte para resolver las dudas que surjan al usar la IA en el día a día."],
 ];
 
 // Un plan tipo para una empresa
 export const PLAN: [string, string][] = [
   ["Diagnóstico", "Reunión con dirección y cuestionario previo."],
-  ["Nivel 1", "Para toda la plantilla de la empresa."],
+  ["Nivel 1", "Para toda la plantilla."],
   ["Nivel 2", "Por departamentos, con sus propios casos."],
-  ["Niveles 3 y 4", "Referentes de cada área y equipo técnico."],
+  ["Niveles 3 y 4", "Para los referentes de cada área y el equipo técnico."],
 ];
 
 export const ONLINE = ["Por videollamada (Teams, Meet o Zoom)", "Práctica en tu propio ordenador", "Test inicial y final para medir el avance"];
 
 export const FAQS: [string, string][] = [
-  ["¿Necesitamos licencias de pago?", "No para empezar: el Nivel 1 se hace con las versiones gratuitas. Las funciones completas de Copilot en Word, Excel o Teams requieren Microsoft 365 Copilot, y algunas herramientas de los niveles 3 y 4 tienen planes de pago."],
-  ["¿Se adapta a nuestro sector?", "Sí. Tras el diagnóstico, los ejercicios se preparan con casos y documentos de tu empresa, sin datos sensibles."],
-  ["¿Sirve para cumplir el Reglamento Europeo de IA?", "Ayuda a acreditar la alfabetización en IA que exige su artículo 4: cada nivel incluye certificado y registro de asistencia."],
-  ["¿Es seguro usar datos de la empresa?", "Con las versiones gratuitas, no. En la formación explicamos qué planes de empresa no usan tus datos para entrenar y qué información no hay que introducir nunca."],
-  ["¿Cuánto cuesta?", "Depende del nivel y del número de participantes. Tras una primera reunión gratuita te enviamos una propuesta a medida."],
+  ["¿Necesitamos licencias de pago?", "Para empezar, no: el Nivel 1 se hace con las versiones gratuitas. Las funciones completas de Copilot en Word, Excel o Teams requieren Microsoft 365 Copilot, y algunas herramientas de los niveles 3 y 4 son de pago."],
+  ["¿Se adapta a nuestro sector?", "Sí. Tras el diagnóstico, preparamos los ejercicios con casos y documentos de tu empresa, sin datos sensibles."],
+  ["¿Sirve para cumplir el Reglamento Europeo de IA?", "Ayuda a cumplir su artículo 4, que pide a las empresas que adopten medidas para promover la alfabetización en IA de su personal. El Reglamento no exige un certificado concreto, pero el nuestro y el registro de asistencia te sirven para demostrar la formación realizada."],
+  ["¿Es seguro usar datos de la empresa?", "Con las versiones gratuitas, no lo recomendamos. En la formación explicamos qué planes de empresa no usan tus datos para entrenar y qué información no hay que introducir nunca."],
+  ["¿Cuánto cuesta?", "Depende del nivel y del número de participantes. Tras una primera reunión gratuita, te enviamos una propuesta a medida."],
   ["¿Es todo online?", "Sí, 100 % online por videollamada, en directo y con práctica en el ordenador de cada participante. Así podemos formar a equipos de cualquier parte de España y Latinoamérica."],
 ];
