@@ -11,7 +11,7 @@ metrics:
   - { value: "100 %", label: "lotes trazados" }
   - { value: "−35 %", label: "tiempo en partes de producción" }
 challenge: Los partes de producción se rellenaban en papel y se pasaban a Excel al final de cada turno. Localizar un lote ante una reclamación podía llevar días.
-solution: Una aplicación web para tablets en planta con la que los operarios registran órdenes de fabricación, consumos y paradas en el momento. Cada lote queda trazado de principio a fin y la dirección ve la eficiencia de cada línea en un panel.
+solution: Desarrollamos una aplicación web para tablets con la que los operarios registran órdenes de fabricación, consumos y paradas en el momento. Cada lote queda trazado de principio a fin y la dirección ve la eficiencia de cada línea en un panel.
 results:
   - { value: "100 %", label: "lotes trazados de principio a fin" }
   - { value: "−35 %", label: "tiempo dedicado a partes de producción" }
@@ -23,7 +23,7 @@ order: 12
 
 ## Qué construimos
 
-- Registro de órdenes de fabricación, consumos y paradas desde tablet.
+- Registro de órdenes de fabricación, consumos y paradas desde una tablet.
 - Trazabilidad completa por lote, de la materia prima al cliente.
 - Panel de eficiencia por línea y por turno.
 - Exportación automática de la producción al ERP.

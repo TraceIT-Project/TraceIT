@@ -2,7 +2,7 @@
 # PROYECTO DE EJEMPLO: sustituir por un proyecto real.
 title: Portal de operaciones para una red de cuatro almacenes
 sector: Logística y distribución
-summary: Estado de cada pedido en tiempo real, incidencias y rutas en una intranet conectada al ERP, con app para los operarios de almacén.
+summary: Una intranet conectada al ERP que muestra cada pedido, las incidencias y las rutas en tiempo real, con una app para los operarios de almacén.
 categories: [intranet, dashboard, movil, integracion]
 tags: [Intranet, Dashboard, App móvil]
 cover: ../../assets/photos/proyecto-logistica.jpg
@@ -11,7 +11,7 @@ metrics:
   - { value: "−60 %", label: "llamadas entre almacenes" }
   - { value: "Tiempo real", label: "estado de cada pedido" }
 challenge: La empresa coordinaba cuatro almacenes con hojas de cálculo compartidas, llamadas y correos. Nadie tenía una visión fiable del estado de los pedidos y las incidencias se detectaban tarde.
-solution: Diseñamos una intranet de operaciones conectada al ERP que muestra cada pedido en tiempo real, centraliza incidencias y rutas, y una app para que los operarios registren la preparación desde el propio almacén.
+solution: Diseñamos una intranet de operaciones conectada al ERP, que muestra cada pedido en tiempo real y reúne las incidencias y las rutas. También hicimos una app para que los operarios registren la preparación desde el propio almacén.
 results:
   - { value: "−60 %", label: "llamadas internas entre almacenes" }
   - { value: "Tiempo real", label: "visibilidad del estado de cada pedido" }

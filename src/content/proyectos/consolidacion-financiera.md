@@ -2,7 +2,7 @@
 # PROYECTO DE EJEMPLO: sustituir por un proyecto real.
 title: Data warehouse y consolidación financiera de un grupo
 sector: Grupo empresarial
-summary: Un data warehouse que une la contabilidad de cinco sociedades con ERP distintos y cierra el mes consolidado con una única versión de las cifras.
+summary: Un data warehouse que une la contabilidad de cinco sociedades con ERP distintos y permite cerrar el mes con una única versión de las cifras.
 categories: [datos, dashboard, integracion]
 tags: [Data warehouse, Finanzas, Power BI]
 cover: ../../assets/photos/proyecto-finanzas.jpg
@@ -11,7 +11,7 @@ metrics:
   - { value: "8 → 3 días", label: "cierre mensual consolidado" }
   - { value: "5", label: "sociedades con cifras comparables" }
 challenge: Un grupo con cinco sociedades y tres ERP distintos (Sage 200, a3ERP y Business Central) consolidaba sus cifras cada mes copiando exportaciones en un Excel enorme. Cada sociedad tenía su propio plan de cuentas y sus propios criterios, el cierre tardaba más de una semana y dirección recibía las cifras cuando ya no servían para decidir.
-solution: Construimos un data warehouse en la nube que integra cada noche la contabilidad, las ventas y las compras de las cinco sociedades, las traduce a un plan de cuentas y unas dimensiones comunes y elimina automáticamente las operaciones entre empresas del grupo. Encima, un modelo de Power BI con la cuenta de resultados, el balance y la tesorería consolidados.
+solution: Construimos un data warehouse en la nube que integra cada noche la contabilidad, las ventas y las compras de las cinco sociedades, las traduce a un plan de cuentas y unas dimensiones comunes y elimina automáticamente las operaciones entre empresas del grupo. Con esos datos, un modelo de Power BI muestra la cuenta de resultados, el balance y la tesorería de todo el grupo.
 results:
   - { value: "8 → 3 días", label: "para el cierre mensual consolidado" }
   - { value: "1", label: "única versión de las cifras para dirección y sociedades" }

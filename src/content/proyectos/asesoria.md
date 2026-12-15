@@ -11,7 +11,7 @@ metrics:
   - { value: "−70 %", label: "tiempo de gestión documental" }
   - { value: "+2.000", label: "documentos al mes sin teclear" }
 challenge: Los clientes enviaban sus facturas por correo, mensajería o en papel, y el equipo las clasificaba y registraba a mano en el programa contable.
-solution: Un portal donde los clientes suben su documentación, y un sistema que extrae los datos de cada factura, la clasifica y la registra en el programa contable, dejando al equipo solo la revisión.
+solution: Creamos un portal donde los clientes suben su documentación y un sistema que extrae los datos de cada factura, la clasifica y la registra en el programa contable. El equipo solo tiene que revisarla.
 results:
   - { value: "−70 %", label: "tiempo de gestión documental" }
   - { value: "+2.000", label: "documentos al mes procesados" }

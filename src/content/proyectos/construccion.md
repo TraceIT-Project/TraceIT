@@ -11,7 +11,7 @@ metrics:
   - { value: "0", label: "partes en papel" }
   - { value: "5 → 1 día", label: "para cerrar el mes" }
 challenge: Los encargados rellenaban partes en papel que llegaban a la oficina días después. Calcular las horas por obra y preparar las nóminas llevaba casi una semana cada mes.
-solution: Una app que funciona sin conexión en obra para registrar partes diarios con fotos y firma, y un panel web para la oficina con horas, materiales y costes por obra, listo para exportar a nóminas.
+solution: Desarrollamos una app que funciona sin conexión para registrar los partes diarios con fotos y firma. En la oficina, un panel web muestra las horas, los materiales y los costes de cada obra, y prepara los datos para las nóminas.
 results:
   - { value: "0", label: "partes en papel" }
   - { value: "5 → 1 día", label: "para cerrar el mes" }

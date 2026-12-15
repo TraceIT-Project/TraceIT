@@ -14,38 +14,38 @@ const featured = (await getCollection("proyectos", (p) => p.data.featured))
   .slice(0, 3);
 
 const pains = [
-  ["Los datos están repartidos en diez Excel y nadie se fía de las cifras.", "Un dashboard con una única fuente de datos, que se actualiza solo."],
+  ["Los datos están repartidos en diez Excel y nadie se fía de las cifras.", "Un panel con todos los datos juntos, que se actualiza solo."],
   ["Tu equipo pierde horas copiando información de un programa a otro.", "Integraciones que conectan tus herramientas y eliminan el trabajo manual."],
-  ["El programa de gestión tiene quince años y nadie se atreve a tocarlo.", "Lo modernizamos por fases, sin parar vuestro día a día."],
+  ["El programa de gestión tiene quince años y nadie se atreve a tocarlo.", "Lo modernizamos por fases, sin que tengas que parar."],
   ["Cada departamento usa su herramienta y la información no fluye.", "Una intranet que reúne personas, documentos y procesos en un solo sitio."],
-  ["Ningún programa del mercado encaja con cómo trabajáis.", "Software diseñado alrededor de tus procesos, no al revés."],
+  ["Ningún programa del mercado encaja con tu forma de trabajar.", "Un software hecho a medida para tus procesos."],
 ];
 
 const steps = [
-  ["Escuchamos", "Reunión inicial gratuita para entender tu negocio y tu reto."],
+  ["Escuchamos", "Una primera reunión gratuita para entender tu negocio y lo que necesitas."],
   ["Proponemos", "Alcance, plan por fases y presupuesto cerrado por escrito."],
   ["Diseñamos", "Un prototipo navegable que validas antes de programar."],
-  ["Desarrollamos", "Entregas parciales al ritmo que acordemos contigo."],
-  ["Evolucionamos", "Puesta en marcha, formación y mantenimiento."],
+  ["Desarrollamos", "Construimos por partes, al ritmo que acordemos contigo."],
+  ["Lanzamos", "Puesta en marcha, formación y mantenimiento."],
 ];
 
 const features = [
-  ["key-round", "El código es tuyo", "Al terminar recibes el código fuente, la documentación y los accesos. Sin licencias por usuario ni ataduras."],
+  ["key-round", "El código es tuyo", "Al terminar recibes el código fuente, la documentación y los accesos. No pagas licencias por usuario."],
   ["receipt", "Presupuesto cerrado por fases", "Sabes qué pagas y qué recibes en cada entrega. Sin sorpresas en la factura."],
-  ["repeat", "Entregas a tu medida", "Acordamos contigo el ritmo de entregas y pruebas el software mientras se construye, en un entorno de pruebas propio."],
+  ["repeat", "Entregas a tu ritmo", "Acordamos contigo cada cuánto entregamos, y vas probando el software mientras lo construimos."],
   ["pen-tool", "Prototipo antes de programar", "Validas pantallas y flujos con tu equipo antes de escribir una línea de código."],
-  ["life-buoy", "Contigo después de la entrega", "Planes de mantenimiento con actualizaciones de seguridad, copias, soporte y mejoras."],
+  ["life-buoy", "Seguimos contigo después de la entrega", "Planes de mantenimiento con actualizaciones de seguridad, copias, soporte y mejoras."],
   ["globe", "En remoto, en España y Latinoamérica", "Trabajamos con empresas de toda España y Latinoamérica, con reuniones por videollamada y herramientas compartidas."],
 ];
 
 const faqs = [
   ["¿Cuánto cuesta un software a medida?", "Depende del alcance: no es lo mismo conectar dos programas que construir una plataforma con varios perfiles de usuario. Tras una primera reunión gratuita, analizamos tu caso y te enviamos un presupuesto cerrado por fases, para que sepas exactamente qué pagas y qué recibes en cada entrega."],
-  ["¿Cuánto tarda en estar listo?", "Depende del proyecto, pero no tienes que esperar al final para verlo: acordamos contigo un calendario de entregas a tu medida y, en cada una, te enseñamos lo construido para que lo pruebes. En la propuesta inicial te damos el calendario por fases."],
+  ["¿Cuánto tarda en estar listo?", "Depende del proyecto, pero no tienes que esperar al final para verlo: acordamos contigo un calendario de entregas y, en cada una, te enseñamos lo nuevo para que lo pruebes. En la propuesta inicial te damos el calendario por fases."],
   ["¿De quién es el código?", "Tuyo. Al terminar te entregamos el código fuente, la documentación y todos los accesos. Sin licencias por usuario ni dependencias que te aten a nosotros."],
-  ["¿Podéis mejorar un programa que ya tenemos?", "Sí. Auditamos lo que tienes, te recomendamos si conviene evolucionarlo o sustituirlo por partes, y lo modernizamos por fases sin parar vuestro día a día."],
-  ["¿Se puede conectar con nuestro ERP, CRM u otras herramientas?", "En la mayoría de los casos, sí: mediante API, acceso a base de datos o intercambio automático de ficheros. Lo comprobamos en la fase de análisis, antes de comprometer nada."],
+  ["¿Podéis mejorar un programa que ya tenemos?", "Sí. Revisamos lo que tienes, te decimos si conviene mejorarlo o sustituirlo por partes, y lo modernizamos por fases sin que tengas que parar."],
+  ["¿Se puede conectar con nuestro ERP, CRM u otras herramientas?", "En la mayoría de los casos, sí: mediante API, acceso a base de datos o intercambio automático de ficheros. Lo comprobamos en la fase de análisis, antes de que te comprometas a nada."],
   ["¿Qué pasa después de la entrega?", "Formamos a tu equipo y te ofrecemos planes de mantenimiento: actualizaciones de seguridad, copias de seguridad, soporte y nuevas funcionalidades cuando las necesites. Si lo prefieres, también con una bolsa de horas mensual."],
-  ["¿Y si no sé exactamente lo que necesito?", "Es lo más habitual. Para eso está la consultoría inicial: entendemos tu proceso, te proponemos la solución más sencilla que funcione y la validamos con un prototipo navegable antes de desarrollar."],
+  ["¿Y si no sé exactamente lo que necesito?", "Es lo más habitual. Para eso está la consultoría inicial: vemos cómo trabajas, te proponemos la solución más sencilla que funcione y la probamos contigo en un prototipo antes de desarrollar."],
   ["¿Trabajáis con empresas de fuera de Málaga?", "Sí. Trabajamos en remoto con empresas de toda España y Latinoamérica, con reuniones por videollamada. Y si estás en Málaga, Granada o Almería, también podemos reunirnos en persona cuando haga falta."],
 ];
 
@@ -72,7 +72,7 @@ const bars = [38, 52, 44, 66, 58, 78, 70, 92];
       <div class="hero__grid">
         <div class="hero__copy">
           <h1 class="h1 hero__title" id="hero-title" data-intro style="--i:1">Tu empresa trabaja a su manera. <span class="hl">Tu software también debería.</span></h1>
-          <p class="lead hero__lead" data-intro style="--i:2">Diseñamos y desarrollamos aplicaciones web y móviles, plataformas de datos, inteligencia artificial e integraciones hechas para tus procesos, y mejoramos el software que ya tienes. De la primera idea a producción, con un equipo que habla tu idioma.</p>
+          <p class="lead hero__lead" data-intro style="--i:2">Desarrollamos aplicaciones web y móviles, plataformas de datos, soluciones de inteligencia artificial e integraciones pensadas para tu forma de trabajar. También mejoramos el software que ya tienes y te acompañamos desde la primera idea hasta la puesta en marcha.</p>
           <div class="hero__actions" data-intro style="--i:3">
             <a class="btn btn--primary" href="/contacto/">Cuéntanos tu proyecto <Icon name="arrow-right" /></a>
             <a class="btn btn--ghost" href="/proyectos/">Ver proyectos</a>
@@ -138,7 +138,7 @@ const bars = [38, 52, 44, 66, 58, 78, 70, 92];
       <div class="sticky-head" data-reveal>
         <p class="eyebrow"><span class="num">01</span> Qué resolvemos</p>
         <h2 class="h2" id="retos-title">¿Te suena alguna de estas situaciones?</h2>
-        <p class="lead">Son las que más escuchamos en la primera reunión. Todas tienen solución, y casi nunca pasa por añadir otra herramienta más.</p>
+        <p class="lead">Son las que más escuchamos en la primera reunión. Todas tienen solución, y casi nunca hace falta añadir otro programa más.</p>
         <a class="link-arrow" href="/contacto/">Cuéntanos la tuya <Icon name="arrow-right" /></a>
       </div>
       <ol class="pains__list" data-stagger>
@@ -159,7 +159,7 @@ const bars = [38, 52, 44, 66, 58, 78, 70, 92];
         <p class="eyebrow"><span class="num">02</span> Servicios</p>
         <h2 class="h2" id="servicios-title">Software a medida para cada parte de tu negocio</h2>
         <div class="sec-head__side">
-          <p class="lead">Desde una integración puntual hasta una plataforma completa, pasando por la consultoría previa. Empezamos por lo que más impacto tiene y crecemos contigo.</p>
+          <p class="lead">Desde una integración puntual hasta una plataforma completa, pasando por la consultoría previa. Empezamos por lo que más te va a ayudar y ampliamos poco a poco.</p>
           <a class="link-arrow" href="/servicios/">Ver todos los servicios <Icon name="arrow-right" /></a>
         </div>
       </div>
@@ -169,7 +169,7 @@ const bars = [38, 52, 44, 66, 58, 78, 70, 92];
           <div class="card__text">
             <span class="icon-box"><Icon name="monitor-smartphone" /></span>
             <h3>Aplicaciones web y móviles a medida</h3>
-            <p>Herramientas de gestión, portales para clientes y apps diseñadas alrededor de tus procesos. Seguras, rápidas y fáciles de usar desde cualquier dispositivo.</p>
+            <p>Herramientas de gestión, portales para clientes y apps pensadas para tus procesos. Seguras, rápidas y fáciles de usar desde cualquier dispositivo.</p>
             <a class="link-arrow card__link" href="/servicios/#aplicaciones-web">Saber más <Icon name="arrow-right" /></a>
           </div>
           <div class="viz viz-app" aria-hidden="true">
@@ -198,7 +198,7 @@ const bars = [38, 52, 44, 66, 58, 78, 70, 92];
         <article class="card span-2 spot">
           <span class="icon-box"><Icon name="building-2" /></span>
           <h3>Intranets y portales de empleado</h3>
-          <p>Comunicación interna, documentos, vacaciones y aprobaciones en un único lugar.</p>
+          <p>Comunicación interna, documentos, vacaciones y aprobaciones en un solo sitio.</p>
           <ul class="chips"><li class="chip">Documentos</li><li class="chip">Vacaciones</li><li class="chip">Aprobaciones</li></ul>
           <a class="link-arrow card__link" href="/servicios/#intranets">Saber más <Icon name="arrow-right" /></a>
         </article>
@@ -214,7 +214,7 @@ const bars = [38, 52, 44, 66, 58, 78, 70, 92];
         <article class="card span-3 spot">
           <span class="icon-box"><Icon name="database" /></span>
           <h3>Plataformas de datos y data warehouse</h3>
-          <p>Todos tus datos en una plataforma única, fiable y documentada, lista para informes, autoservicio e IA.</p>
+          <p>Todos tus datos en una plataforma única, fiable y documentada, lista para hacer informes y usar IA.</p>
           <ul class="chips"><li class="chip">Data warehouse</li><li class="chip">Calidad del dato</li><li class="chip">Power BI</li></ul>
           <a class="link-arrow card__link" href="/servicios/#plataformas-datos">Saber más <Icon name="arrow-right" /></a>
         </article>
@@ -232,7 +232,7 @@ const bars = [38, 52, 44, 66, 58, 78, 70, 92];
         <article class="card span-2 spot">
           <span class="icon-box"><Icon name="workflow" /></span>
           <h3>Integraciones y automatización</h3>
-          <p>Conectamos tus herramientas para que los datos fluyan solos entre ellas.</p>
+          <p>Conectamos tus herramientas para que los datos pasen solos de una a otra.</p>
           <div class="viz-flow" aria-hidden="true">
             <svg viewBox="0 0 300 108">
               <path class="wire" d="M62 21C92 21 92 54 122 54M62 87C92 87 92 54 122 54M178 54C193 54 193 21 208 21M178 54C193 54 193 87 208 87"></path>
@@ -252,7 +252,7 @@ const bars = [38, 52, 44, 66, 58, 78, 70, 92];
         <article class="card span-2 spot">
           <span class="icon-box"><Icon name="history" /></span>
           <h3>Modernización de software</h3>
-          <p>Evolucionamos o sustituimos por fases ese programa antiguo del que depende tu negocio.</p>
+          <p>Mejoramos o sustituimos por fases ese programa antiguo del que depende tu negocio.</p>
           <div class="viz-legacy" aria-hidden="true">
             <div class="viz-legacy__old"><span>Access · VB6</span><span>Excel con macros</span></div>
             <Icon name="arrow-right" />
@@ -264,8 +264,8 @@ const bars = [38, 52, 44, 66, 58, 78, 70, 92];
         <article class="card card--wide span-6 spot">
           <div class="card__text">
             <span class="icon-box"><Icon name="life-buoy" /></span>
-            <h3>Mantenimiento y evolución</h3>
-            <p>Tu software siempre al día: actualizaciones de seguridad, copias de seguridad, soporte y nuevas funcionalidades cuando las necesites. También con bolsa de horas mensual.</p>
+            <h3>Mantenimiento y mejoras</h3>
+            <p>Mantenemos tu software al día: actualizaciones, copias de seguridad, soporte y nuevas funcionalidades cuando las necesites. También con una bolsa de horas mensual.</p>
             <a class="link-arrow card__link" href="/servicios/#mantenimiento">Saber más <Icon name="arrow-right" /></a>
           </div>
           <div class="viz viz-status" aria-hidden="true">
@@ -288,7 +288,7 @@ const bars = [38, 52, 44, 66, 58, 78, 70, 92];
         <p class="eyebrow"><span class="num">03</span> Proyectos</p>
         <h2 class="h2" id="proyectos-title">Software que ya funciona en empresas como la tuya</h2>
         <div class="sec-head__side">
-          <p class="lead">Algunos de los proyectos que hemos desarrollado para empresas de distintos sectores: retos reales, soluciones a medida y resultados que se notan en el día a día.</p>
+          <p class="lead">Algunos de los proyectos que hemos desarrollado para empresas de distintos sectores: qué problema tenían, qué construimos y qué consiguieron.</p>
           <a class="link-arrow" href="/proyectos/">Ver todos los proyectos <Icon name="arrow-right" /></a>
         </div>
       </div>
@@ -304,9 +304,9 @@ const bars = [38, 52, 44, 66, 58, 78, 70, 92];
     <div class="container">
       <div class="sec-head sec-head--split" data-reveal>
         <p class="eyebrow"><span class="num">04</span> Cómo trabajamos</p>
-        <h2 class="h2" id="proceso-title">Un proceso claro, de la primera idea a producción</h2>
+        <h2 class="h2" id="proceso-title">Un proceso claro, de la primera idea a la puesta en marcha</h2>
         <div class="sec-head__side">
-          <p class="lead">Sabes en todo momento qué estamos haciendo, cuánto cuesta y qué vas a recibir. Sin cajas negras.</p>
+          <p class="lead">Sabes en todo momento qué estamos haciendo, cuánto cuesta y qué vas a recibir.</p>
           <a class="btn btn--ghost" href="/como-trabajamos/">Ver cómo trabajamos <Icon name="arrow-right" /></a>
         </div>
       </div>
@@ -338,8 +338,8 @@ const bars = [38, 52, 44, 66, 58, 78, 70, 92];
       <div>
         <div class="sec-head sec-head--flush" data-reveal>
           <p class="eyebrow"><span class="num">06</span> Por qué TraceIT</p>
-          <h2 class="h2" id="porque-title">Un socio tecnológico, no un proveedor más</h2>
-          <p class="lead">Estas son las reglas con las que trabajamos en cada proyecto, sea grande o pequeño.</p>
+          <h2 class="h2" id="porque-title">Cómo es trabajar con nosotros</h2>
+          <p class="lead">Trabajamos igual en todos los proyectos, sean del tamaño que sean.</p>
         </div>
         <div class="features" data-stagger>
           {features.map(([icon, title, text]) => (

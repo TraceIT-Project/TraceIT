@@ -29,7 +29,7 @@ order: 3
 - Modelos de previsión por referencia, familia y canal, que combinan métodos estadísticos y machine learning según cómo se vende cada producto.
 - Un cuadro de mando con la previsión, su fiabilidad y las desviaciones frente a lo que realmente se vendió.
 - Una propuesta automática de compras y órdenes de fabricación que el planificador revisa y valida.
-- Una pantalla para que el equipo comercial ajuste la previsión con lo que los datos no saben, como la llegada de un cliente nuevo.
+- Una pantalla para que el equipo comercial ajuste la previsión con información que no está en los datos, como la llegada de un cliente nuevo.
 
 ## Cómo lo hicimos
 

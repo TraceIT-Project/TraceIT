@@ -24,7 +24,7 @@ const services: Service[] = [
   {
     id: "aplicaciones-web",
     title: "Aplicaciones web a medida",
-    text: "Herramientas de gestión, portales para clientes o proveedores y plataformas internas construidas alrededor de cómo trabaja tu empresa. Funcionan en cualquier navegador y dispositivo, sin instalaciones.",
+    text: "Herramientas de gestión, portales para clientes o proveedores y plataformas internas adaptadas a cómo trabaja tu empresa. Funcionan en cualquier navegador y dispositivo, sin instalar nada.",
     checklist: ["Análisis de procesos y diseño de la experiencia de uso", "Perfiles de usuario, permisos y control de accesos", "Diseño adaptado a ordenador, tablet y móvil", "Integración con tus sistemas actuales"],
     ideal: "tu equipo trabaja con hojas de cálculo, correos y papel para algo que debería estar en un único sistema.",
     photo: { src: codigo, alt: "Portátil con código fuente en pantalla sobre una mesa" },
@@ -32,7 +32,7 @@ const services: Service[] = [
   {
     id: "apps-moviles",
     title: "Apps móviles",
-    text: "Aplicaciones para iOS y Android que acompañan a tu equipo o a tus clientes allí donde estén, conectadas con tu software y tus datos.",
+    text: "Aplicaciones para iOS y Android que tu equipo o tus clientes pueden usar estén donde estén, conectadas con tu software y tus datos.",
     checklist: ["Apps para iOS y Android", "Diseño pensado para el uso diario", "Conexión con tu software y tus datos", "Publicación en App Store y Google Play"],
     ideal: "tu equipo trabaja fuera de la oficina o quieres ofrecer a tus clientes una app propia.",
     photo: { src: appMovil, alt: "Mano sosteniendo un móvil con una aplicación de gráficas delante de un escritorio" },
@@ -40,7 +40,7 @@ const services: Service[] = [
   {
     id: "inteligencia-artificial",
     title: "Inteligencia artificial y agentes",
-    text: "Ponemos la IA a trabajar sobre tus procesos reales: agentes que leen correos y documentos, consultan tu ERP y preparan el trabajo para que tu equipo solo tenga que revisar y decidir.",
+    text: "Usamos la IA para quitarte trabajo repetitivo: agentes que leen correos y documentos, consultan tu ERP y lo dejan todo preparado para que tu equipo solo tenga que revisar y decidir.",
     checklist: ["Agentes de IA conectados a tu ERP, tu CRM y tu correo", "Lectura y extracción de datos de facturas, pedidos y contratos", "Asistentes que responden con tu documentación y citan la fuente", "Previsión de ventas y demanda con machine learning"],
     ideal: "tu equipo pasa horas leyendo, clasificando y tecleando información, o planificas con previsiones hechas a mano.",
     viz: "ai",
@@ -48,8 +48,8 @@ const services: Service[] = [
   {
     id: "plataformas-datos",
     title: "Plataformas de datos y data warehouse",
-    text: "Reunimos los datos de tu ERP, tu CRM, tu tienda online y tus hojas de cálculo en una plataforma única, fiable y documentada, lista para informes, autoservicio e inteligencia artificial.",
-    checklist: ["Data warehouse en la nube: Azure, AWS o Google Cloud", "Cargas automáticas desde ERP, CRM, APIs y ficheros", "Calidad del dato, linaje y catálogo documentado", "Permisos por perfil y modelos listos para Power BI"],
+    text: "Reunimos los datos de tu ERP, tu CRM, tu tienda online y tus hojas de cálculo en una plataforma única, fiable y documentada, lista para hacer informes y usar inteligencia artificial.",
+    checklist: ["Data warehouse en la nube: Azure, AWS o Google Cloud", "Cargas automáticas desde ERP, CRM, APIs y ficheros", "Controles de calidad y documentación de cada dato", "Permisos por perfil y modelos listos para Power BI"],
     ideal: "tus datos están repartidos en varios sistemas, nadie se fía de las cifras o quieres empezar con IA y no sabes si tus datos están preparados.",
     viz: "data",
   },
@@ -64,15 +64,15 @@ const services: Service[] = [
   {
     id: "dashboards",
     title: "Dashboards y cuadros de mando",
-    text: "Convertimos tus datos en indicadores claros y actualizados para que tomes decisiones con información fiable, no con intuiciones.",
+    text: "Convertimos tus datos en indicadores claros y actualizados para que tomes decisiones con información fiable.",
     checklist: ["Conexión con ERP, CRM, bases de datos y Excel", "Indicadores a medida para dirección, ventas u operaciones", "Actualización automática y alertas", "Desarrollo propio o con Power BI"],
-    ideal: "preparar un informe os lleva horas y cada departamento tiene sus propias cifras.",
+    ideal: "preparar un informe te lleva horas y cada departamento maneja cifras distintas.",
     viz: "dashboard",
   },
   {
     id: "integraciones",
     title: "Integraciones y automatización",
-    text: "Conectamos las herramientas que ya usas para que la información fluya sola entre ellas, y automatizamos las tareas repetitivas.",
+    text: "Conectamos las herramientas que ya usas para que la información pase sola de una a otra, y automatizamos las tareas repetitivas.",
     checklist: ["Integraciones por API entre ERP, CRM, tienda online y facturación", "Sincronización automática de datos", "Automatización de tareas y documentos", "Avisos y registro de cada proceso"],
     ideal: "alguien de tu equipo dedica horas cada semana a copiar datos de un programa a otro.",
     viz: "flow",
@@ -80,23 +80,23 @@ const services: Service[] = [
   {
     id: "modernizacion",
     title: "Modernización de software",
-    text: "Evolucionamos ese programa antiguo del que depende tu negocio, o lo sustituimos por partes, sin parar tu actividad.",
-    checklist: ["Auditoría del software y del código actual", "Plan de migración por fases", "Migración de datos", "Convivencia del sistema antiguo y el nuevo durante la transición"],
+    text: "Mejoramos ese programa antiguo del que depende tu negocio, o lo sustituimos por partes, sin parar tu actividad.",
+    checklist: ["Auditoría del software y del código actual", "Plan de migración por fases", "Migración de datos", "Los dos sistemas funcionan a la vez durante el cambio"],
     ideal: "tu software funciona, pero es lento, inseguro o nadie sabe cómo cambiarlo.",
     photo: { src: revision, alt: "Dos personas revisando código juntas frente a una pantalla" },
   },
   {
     id: "consultoria",
     title: "Consultoría, auditoría y prototipado",
-    text: "Antes de invertir en desarrollo, te ayudamos a decidir bien: analizamos tus procesos o el software que ya tienes, y validamos la solución con un prototipo.",
+    text: "Te ayudamos a decidir bien antes de invertir: analizamos tus procesos o el software que ya tienes, y probamos la solución con un prototipo.",
     checklist: ["Análisis de procesos y requisitos", "Auditoría de software y código, con informe de riesgos", "Recomendación de arquitectura y tecnología", "Prototipo navegable y hoja de ruta por fases"],
-    ideal: "tienes clara la necesidad pero no cómo resolverla, o quieres saber en qué estado está tu software.",
+    ideal: "sabes lo que necesitas pero no cómo resolverlo, o quieres saber en qué estado está tu software.",
     photo: { src: bocetos, alt: "Bocetos de pantallas de una aplicación dibujados a mano" },
   },
   {
     id: "mantenimiento",
-    title: "Mantenimiento y evolución",
-    text: "Tu software, siempre al día y en buenas manos. Nos ocupamos de que siga funcionando y de que crezca con tu empresa.",
+    title: "Mantenimiento y mejoras",
+    text: "Nos ocupamos de que tu software siga funcionando, esté al día y crezca con tu empresa.",
     checklist: ["Actualizaciones de seguridad", "Copias de seguridad", "Soporte ante incidencias", "Mejoras y nuevas funcionalidades, también con bolsa de horas mensual"],
     ideal: "quieres olvidarte de la parte técnica y centrarte en tu negocio.",
     viz: "status",
@@ -121,7 +121,7 @@ const total = String(services.length).padStart(2, "0");
   <PageHero
     full
     eyebrow="Servicios"
-    title="Software a medida, de la idea a producción"
+    title="Software a medida, de la idea a la puesta en marcha"
     lead="Diseñamos, desarrollamos y mantenemos software, plataformas de datos y soluciones de inteligencia artificial para empresas. Podemos encargarnos de un proyecto completo o de una parte concreta: tú eliges por dónde empezar."
   >
     <ul class="chips">
@@ -196,7 +196,7 @@ const total = String(services.length).padStart(2, "0");
                   <div class="mock__kpis" style="margin-top:12px">
                     <div class="kpi"><small>Tablas</small><b>1.240</b><em>▲ 38 nuevas</em></div>
                     <div class="kpi"><small>Calidad</small><b>99,2 %</b><em>▲ 0,6 pts</em></div>
-                    <div class="kpi"><small>Frescura</small><b>5 min</b><em>▲ en plazo</em></div>
+                    <div class="kpi"><small>Última carga</small><b>5 min</b><em>▲ en plazo</em></div>
                   </div>
                   <ul class="viz-status__list">
                     <li><Icon name="database" /> Ventas · cargado hace 4 min</li>
@@ -239,7 +239,7 @@ const total = String(services.length).padStart(2, "0");
       <div class="sec-head" data-reveal>
         <p class="eyebrow">Formas de colaborar</p>
         <h2 class="h2" id="modelos-title">Elige cómo trabajamos juntos</h2>
-        <p class="lead">Nos adaptamos al momento de tu proyecto: desde un análisis previo hasta un equipo técnico que te acompaña cada mes.</p>
+        <p class="lead">Nos adaptamos a lo que necesites: desde un análisis previo hasta un equipo técnico que te acompaña cada mes.</p>
       </div>
       <div class="models" data-stagger>
         {models.map((m) => (

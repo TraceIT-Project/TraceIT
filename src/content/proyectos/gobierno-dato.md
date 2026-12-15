@@ -1,17 +1,17 @@
 ---
 # PROYECTO DE EJEMPLO: sustituir por un proyecto real.
-title: Catálogo y gobierno del dato con linaje de extremo a extremo
+title: Catálogo y gobierno del dato para una gran empresa
 sector: Gran empresa
-summary: Un catálogo de datos conectado a bases de datos, data warehouse y BI, con glosario, calidad y linaje para encontrar en minutos el origen de un error.
+summary: Un catálogo que explica qué significa cada dato, de dónde viene y quién es su responsable, para encontrar en minutos el origen de un error.
 categories: [datos, integracion]
 tags: [Gobierno del dato, Linaje, Calidad]
 cover: ../../assets/photos/proyecto-gobierno-dato.jpg
 coverAlt: Pasillo de un centro de datos entre filas de armarios de servidores
 metrics:
   - { value: "Días → minutos", label: "para localizar el origen de un error" }
-  - { value: "+3.000", label: "activos de datos documentados" }
+  - { value: "+3.000", label: "tablas, informes y procesos documentados" }
 challenge: La compañía había ido sumando aplicaciones y bases de datos sin catálogo ni documentación. El significado de cada dato estaba en la cabeza de unas pocas personas, y cuando una cifra salía mal en un informe, encontrar su origen era una investigación manual de días entre sistemas y equipos.
-solution: Implantamos una plataforma de catálogo y gobierno del dato conectada a las bases de datos, al data warehouse, a los procesos de carga y a las herramientas de BI. Con negocio definimos responsables por dominio, un glosario común y reglas de calidad automáticas, y dejamos visible el linaje desde cada origen hasta cada informe.
+solution: Implantamos una plataforma de catálogo y gobierno del dato conectada a las bases de datos, al data warehouse, a los procesos de carga y a las herramientas de BI. Con cada departamento definimos los responsables, un glosario común y controles de calidad automáticos. Ahora se puede seguir el recorrido de cada dato desde su origen hasta el informe, lo que se conoce como linaje.
 results:
   - { value: "Días → minutos", label: "para localizar el origen de un error en un informe" }
   - { value: "+3.000", label: "tablas, informes y procesos documentados y con responsable" }

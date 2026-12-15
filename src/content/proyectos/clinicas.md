@@ -11,7 +11,7 @@ metrics:
   - { value: "0 días", label: "de parada en la migración" }
   - { value: "−40 %", label: "citas perdidas" }
 challenge: La red de clínicas dependía de una aplicación de escritorio de hace quince años, instalada en cada centro, sin acceso remoto y con los datos repartidos.
-solution: La sustituimos por fases por una aplicación web con agenda multicentro, historial centralizado y recordatorios automáticos, migrando quince años de datos sin detener la actividad.
+solution: La fuimos sustituyendo por una aplicación web con agenda para todos los centros, historial centralizado y recordatorios automáticos. Migramos quince años de datos sin detener la actividad.
 results:
   - { value: "0 días", label: "de parada durante la migración" }
   - { value: "−40 %", label: "citas perdidas gracias a los recordatorios" }

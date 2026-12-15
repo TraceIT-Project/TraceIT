@@ -2,16 +2,16 @@
 # PROYECTO DE EJEMPLO: sustituir por un proyecto real.
 title: Migración del data warehouse a la nube
 sector: Gran empresa
-summary: De servidores propios a un lakehouse en Azure con Databricks, dbt y Power BI, con cargas por dominio, seguridad centralizada y autoservicio.
+summary: El data warehouse pasó de servidores propios a Azure, con cargas mucho más rápidas, permisos centralizados e informes que cada área puede crear.
 categories: [datos, dashboard, modernizacion]
 tags: [Data warehouse, Cloud, Power BI]
 cover: ../../assets/photos/proyecto-plataforma-datos.jpg
 coverAlt: Sala de servidores de un centro de datos con racks y cableado
 metrics:
   - { value: "4 h → 35 min", label: "ciclo diario de carga de datos" }
-  - { value: "Bajo demanda", label: "actualización urgente por dominio" }
-challenge: El data warehouse de la compañía vivía en sus propios servidores y se alimentaba con procesos nocturnos que tardaban horas y no avisaban cuando fallaban, así que los errores los descubrían los usuarios al abrir los informes. Cada informe aplicaba sus propias reglas de acceso, y cualquier cambio dependía del equipo de IT.
-solution: Diseñamos una plataforma lakehouse en Azure y migramos a ella los datos dominio a dominio, sin interrumpir el servicio. La ingesta combina cargas incrementales, captura de cambios y cargas completas según cada origen. Los datos se organizan en capas en Delta Lake, la lógica de negocio vive en dbt y Power BI sirve modelos certificados con una única tabla de permisos. Hoy el equipo de datos del cliente opera la plataforma de forma autónoma.
+  - { value: "Bajo demanda", label: "actualización urgente de cada área" }
+challenge: La compañía tenía el data warehouse en sus propios servidores y lo cargaba con procesos nocturnos que tardaban horas y no avisaban cuando fallaban, así que los errores los descubrían los usuarios al abrir los informes. Cada informe aplicaba sus propias reglas de acceso, y cualquier cambio dependía del equipo de IT.
+solution: Diseñamos una plataforma en Azure y migramos los datos área por área, sin interrumpir el servicio. Según el origen, los datos se cargan completos o solo con los cambios, y después se limpian y se ordenan por capas. Todos los informes de Power BI parten de las mismas cifras y de una única tabla de permisos. Hoy el equipo de datos del cliente gestiona la plataforma por su cuenta.
 results:
   - { value: "4 h → 35 min", label: "ciclo diario de carga y transformación" }
   - { value: "1", label: "tabla de permisos para todos los informes y el autoservicio" }

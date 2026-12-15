@@ -11,7 +11,7 @@ metrics:
   - { value: "−25 %", label: "roturas de stock en tienda" }
   - { value: "Diario", label: "ventas y stock por tienda" }
 challenge: Una cadena con más de 40 tiendas y venta online tenía las ventas en el TPV de cada tienda, el canal online en otra plataforma y el stock en el ERP. Cada lunes, el equipo de compras cruzaba exportaciones en Excel para decidir qué reponer, y las roturas de stock en las tiendas con más venta se descubrían cuando un cliente se iba sin el producto.
-solution: Construimos un data warehouse en la nube que reúne cada noche las ventas de todas las tiendas y de la tienda online, el stock y los costes del ERP, con las mismas definiciones de producto, tienda y margen. Encima, un cuadro de mando para dirección y compras y un cálculo de reposición por tienda que propone qué enviar a cada una.
+solution: Construimos un data warehouse en la nube que reúne cada noche las ventas de todas las tiendas y de la tienda online, el stock y los costes del ERP, con las mismas definiciones de producto, tienda y margen. Con esos datos hicimos un cuadro de mando para dirección y compras, y un cálculo de reposición que propone qué enviar a cada tienda.
 results:
   - { value: "−25 %", label: "roturas de stock en las tiendas" }
   - { value: "1 día → 1 h", label: "para preparar la reposición semanal" }
@@ -36,7 +36,7 @@ order: 1
 - **Meses 1-2 · Modelo de datos.** Definimos con dirección y compras qué es una venta, un margen o una rotura, y unificamos el catálogo de productos.
 - **Meses 3-5 · Integración.** Conexión con los TPV, la tienda online y el ERP, y carga de dos años de histórico conciliada con la contabilidad.
 - **Meses 6-7 · Cuadro de mando.** Paneles por perfil, probados primero con un grupo de encargados de tienda.
-- **Meses 8-9 · Reposición.** Cálculo de reposición en paralelo con el proceso manual durante dos temporadas cortas, hasta que compras confió en él.
+- **Meses 8-9 · Reposición.** El cálculo de reposición funcionó varias semanas en paralelo con el proceso manual, hasta que el equipo de compras confió en él.
 
 ## Tecnologías que usamos
 

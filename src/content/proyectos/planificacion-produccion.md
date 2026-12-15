@@ -2,7 +2,7 @@
 # PROYECTO DE EJEMPLO: sustituir por un proyecto real.
 title: Planificación de producción y MRP conectados al ERP
 sector: Fabricación metálica
-summary: Un planificador de producción con cálculo de necesidades de material, secuenciación por máquina y control de planta en tiempo real, integrado con Sage 200.
+summary: Un planificador que calcula los materiales necesarios, ordena el trabajo de cada máquina y sigue la planta en tiempo real, conectado con Sage 200.
 categories: [web, integracion, dashboard]
 tags: [MRP, Planificación, Control de planta]
 cover: ../../assets/photos/proyecto-planificacion.jpg
@@ -10,7 +10,7 @@ coverAlt: Nave industrial de fabricación metálica con maquinaria y estantería
 metrics:
   - { value: "1 día → 1 h", label: "para preparar el plan semanal" }
   - { value: "78 → 92 %", label: "pedidos entregados en plazo" }
-challenge: Un fabricante de estructuras y componentes metálicos, con líneas de corte, plegado, soldadura y pintura, planificaba la producción en una pizarra y varias hojas de cálculo. Las necesidades de material se calculaban a mano, las urgencias reordenaban la planta varias veces al día y nadie sabía con certeza qué pedidos iban a llegar a tiempo.
+challenge: Un fabricante de estructuras y componentes metálicos, con líneas de corte, plegado, soldadura y pintura, planificaba la producción en una pizarra y varias hojas de cálculo. Las necesidades de material se calculaban a mano, las urgencias obligaban a reorganizar la planta varias veces al día y nadie sabía con certeza qué pedidos iban a llegar a tiempo.
 solution: Desarrollamos un planificador que calcula las necesidades de material a partir de pedidos y previsiones, propone la mejor secuencia en cada máquina según capacidades, cambios de utillaje y fechas de entrega, y recibe desde la planta el avance real de cada orden. Todo está conectado con Sage 200, que sigue siendo el sistema de gestión de la empresa.
 results:
   - { value: "1 día → 1 h", label: "para preparar el plan semanal" }

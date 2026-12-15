@@ -33,8 +33,8 @@ order: 2
 
 ## Cómo lo hicimos
 
-- **Meses 1-2 · Diagnóstico.** Analizamos seis meses de correos para medir qué tipos de consulta llegaban y cuánto tiempo consumía cada uno, y priorizamos los casos por retorno.
-- **Meses 3-5 · Primer agente.** Registro de pedidos por email, el caso con más volumen, funcionando primero en modo sombra y comparado con el trabajo manual.
+- **Meses 1-2 · Diagnóstico.** Analizamos seis meses de correos para medir qué tipos de consulta llegaban y cuánto tiempo consumía cada uno, y empezamos por los que más tiempo podían ahorrar.
+- **Meses 3-5 · Primer agente.** Registro de pedidos por email, el caso con más volumen. Al principio funcionó en paralelo, sin enviar nada, para compararlo con el trabajo manual.
 - **Meses 6-8 · Más casos.** Consultas de plazos, asistente técnico y reclamaciones, cada uno con su batería de pruebas de calidad.
 - **Mes 9 · Formación y traspaso.** Formación a los usuarios y medición del ahorro real frente a la situación de partida.
 

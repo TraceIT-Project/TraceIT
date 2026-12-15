@@ -11,7 +11,7 @@ metrics:
   - { value: "2 h → 45 min", label: "reunión comercial semanal" }
   - { value: "100 %", label: "ofertas con próximo paso" }
 challenge: Una ingeniería mediana vendía proyectos con decenas de ofertas abiertas a la vez, repartidas entre correos, hojas de cálculo y la memoria de cada técnico. La reunión comercial semanal se iba en reconstruir en qué punto estaba cada oferta, y los clientes se daban de alta dos veces, en el Excel y en SAP Business One.
-solution: Construimos un CRM a medida, con muy pocas pantallas y pensado para su forma de vender, con clientes, oportunidades y ofertas con su próximo paso, y una vista que guía la reunión semanal. Se integra en ambos sentidos con SAP Business One, de modo que clientes, ofertas y pedidos se dan de alta una sola vez.
+solution: Construimos un CRM a medida, con muy pocas pantallas y pensado para su forma de vender. Cada oferta tiene un responsable y un próximo paso, y hay una vista preparada para la reunión semanal. Está conectado en ambos sentidos con SAP Business One, así que los clientes, las ofertas y los pedidos se dan de alta una sola vez.
 results:
   - { value: "2 h → 45 min", label: "duración de la reunión comercial semanal" }
   - { value: "100 %", label: "de las ofertas con próximo paso y fecha" }
