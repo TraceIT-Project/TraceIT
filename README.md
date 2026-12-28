@@ -79,13 +79,14 @@ Los iconos están en `src/data/icons.json`: las claves `i-*` son iconos de inter
 
 ## Marca y logos
 
-- `brand/`: logo completo con subtítulo (en versión para fondo claro y para fondo oscuro) y símbolo, en vectorial. Es la referencia para imprenta, presentaciones o redes.
-- `public/img/logo.svg` y `logo-light.svg`: logo sin subtítulo usado en la web, con el texto centrado verticalmente respecto al símbolo.
-- `public/favicon.svg`, `favicon-32.png`, `apple-touch-icon.png` e `img/icon-*.png`: iconos del navegador y de la app.
+- `brand/`: logo completo con subtítulo (en versión para fondo claro y para fondo oscuro) y símbolo, en vectorial. El kit oficial completo (horizontal, vertical, icono, letras, perfil y favicons, en SVG y PNG) está aparte, fuera del repositorio.
+- `public/img/logo.svg` y `logo-light.svg`: logo sin subtítulo usado en la web, con el texto centrado verticalmente respecto al símbolo. Las versiones para fondo oscuro usan el turquesa claro `#2FD0BC` para que se lean bien.
+- `public/img/simbolo-macizo-light.svg`: símbolo macizo para tamaños pequeños (menos de ~32 px), donde el de contorno queda demasiado fino.
+- `public/favicon.svg`, `favicon.ico`, `favicon-16/32/48.png`, `apple-touch-icon.png` e `img/icon-*.png`: iconos del navegador y de la app (símbolo macizo del kit oficial).
 - `public/img/og-image.jpg`: imagen que aparece al compartir la web en redes sociales.
 - `src/data/mark-paths.json`: contornos del símbolo que se dibuja animado en el fondo de las portadas.
 
-Colores de marca: azul `#163458` y turquesa `#0AAA98`.
+Colores de marca: azul `#00315B` y turquesa `#00AD9A`.
 
 ## Formulario de contacto (Web3Forms)
 
