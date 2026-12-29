@@ -28,6 +28,7 @@ src/
   content/proyectos/    Un archivo Markdown por proyecto
   data/
     site.ts             Datos de contacto, legales, menú y tecnologías
+    equipo.ts           Socios fundadores: área, trayectoria, LinkedIn y foto
     icons.json          Iconos y logotipos de tecnologías usados en la web
     mark-paths.json     Contornos del símbolo animado del fondo
   layouts/Base.astro    Estructura común: <head>, cabecera, pie y metadatos
@@ -47,6 +48,7 @@ worker/index.js         Worker de Cloudflare: redirige www a traceit.es
 | Tecnologías (carrusel de la portada y sección de Servicios)    | `src/data/site.ts` (`TECH`)                   |
 | Proyectos                                                      | `src/content/proyectos/*.md`                  |
 | Formación en IA (niveles, temarios, casos, preguntas)          | `src/data/formacion.ts`                       |
+| Socios fundadores y sus fotos (página Nosotros)                | `src/data/equipo.ts` (`SOCIOS`)               |
 | Sectores de la portada                                         | `src/components/Sectors.astro`                |
 | Preguntas frecuentes                                           | `src/pages/index.astro` (`faqs`)              |
 | Textos de cada página                                          | `src/pages/*.astro`                           |
