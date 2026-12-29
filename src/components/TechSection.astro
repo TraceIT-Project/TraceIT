@@ -3,9 +3,9 @@ import Icon from "./Icon.astro";
 import TechStack from "./TechStack.astro";
 
 const principles = [
-  ["shield-check", "Tecnologías consolidadas", "Herramientas maduras, con soporte a largo plazo y una gran comunidad detrás."],
-  ["puzzle", "Elegidas para tu caso", "Partimos de tus sistemas actuales y elegimos lo que mejor encaja con ellos."],
-  ["file-text", "Sin ataduras", "Código documentado y estándar: cualquier equipo podrá mantenerlo."],
+  ["shield-check", "Tecnologías consolidadas", "Herramientas maduras, con soporte a largo plazo y una amplia comunidad."],
+  ["puzzle", "Elegidas para tu caso", "Partimos de tus sistemas actuales y elegimos las tecnologías que mejor encajan con ellos."],
+  ["file-text", "Sin dependencias", "Código documentado y basado en estándares, que cualquier equipo técnico puede mantener."],
 ];
 ---
 
@@ -13,8 +13,8 @@ const principles = [
   <div class="container tech-layout">
     <div class="sticky-head" data-reveal>
       <p class="eyebrow">Tecnologías</p>
-      <h2 class="h2" id="tecnologias-title">Tecnología estándar, sin ataduras</h2>
-      <p class="lead">Trabajamos con las tecnologías más consolidadas del mercado para que tu software sea fiable y fácil de mantener.</p>
+      <h2 class="h2" id="tecnologias-title">Tecnología estándar y fácil de mantener</h2>
+      <p class="lead">Trabajamos con tecnologías consolidadas para que tu software sea fiable y pueda evolucionar con tu empresa.</p>
       <ul class="principles">
         {principles.map(([icon, title, text]) => (
           <li><span class="icon-box"><Icon name={icon} /></span><div><strong>{title}</strong><p>{text}</p></div></li>

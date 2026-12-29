@@ -2,7 +2,7 @@
 # PROYECTO DE EJEMPLO: sustituir por un proyecto real.
 title: Modernización del sistema de citas de una red de clínicas
 sector: Salud
-summary: Sustituimos por fases una aplicación de escritorio de hace quince años por una web con agenda multicentro y recordatorios automáticos.
+summary: Sustitución gradual de una aplicación de escritorio de hace quince años por una plataforma web con agenda multicentro y recordatorios automáticos.
 categories: [modernizacion, web]
 tags: [Modernización, Aplicación web]
 cover: ../../assets/photos/proyecto-clinicas.jpg
@@ -11,7 +11,7 @@ metrics:
   - { value: "0 días", label: "de parada en la migración" }
   - { value: "−40 %", label: "citas perdidas" }
 challenge: La red de clínicas dependía de una aplicación de escritorio de hace quince años, instalada en cada centro, sin acceso remoto y con los datos repartidos.
-solution: La fuimos sustituyendo por una aplicación web con agenda para todos los centros, historial centralizado y recordatorios automáticos. Migramos quince años de datos sin detener la actividad.
+solution: La sustituimos gradualmente por una aplicación web con agenda para todos los centros, historial centralizado y recordatorios automáticos. Migramos los datos históricos sin detener la actividad.
 results:
   - { value: "0 días", label: "de parada durante la migración" }
   - { value: "−40 %", label: "citas perdidas gracias a los recordatorios" }
@@ -26,7 +26,7 @@ order: 16
 - Agenda multicentro con disponibilidad en tiempo real.
 - Historial del paciente centralizado y con control de accesos.
 - Recordatorios automáticos de cita.
-- Migración por fases de quince años de datos, conviviendo con el sistema antiguo.
+- Migración por fases de quince años de datos, en paralelo con el sistema antiguo.
 
 ## Cómo lo hicimos
 

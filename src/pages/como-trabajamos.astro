@@ -7,36 +7,36 @@ import Icon from "../components/Icon.astro";
 import planificacion from "../assets/photos/planificacion-muro.jpg";
 
 const deliverables = [
-  ["receipt", "Propuesta y presupuesto cerrado", "Alcance, plan por fases y precio por escrito antes de empezar. Sin sorpresas en la factura."],
+  ["receipt", "Propuesta y presupuesto cerrado", "Alcance, plan por fases y precio por escrito antes de empezar el proyecto."],
   ["pen-tool", "Prototipo navegable", "Las pantallas y los flujos principales, para validarlos con tu equipo antes de programar."],
-  ["repeat", "Entregas a tu ritmo", "Acordamos contigo cada cuánto entregamos, y en cada entrega pruebas lo nuevo."],
-  ["key-round", "Código y documentación", "Al terminar recibes el código fuente, la documentación y todos los accesos. Es tuyo."],
-  ["users", "Formación para tu equipo", "Te ayudamos a poner el software en marcha para que tu equipo lo use desde el primer día."],
-  ["life-buoy", "Mantenimiento y mejoras", "Actualizaciones de seguridad, copias de seguridad, soporte y mejoras, también con bolsa de horas."],
+  ["repeat", "Entregas acordadas contigo", "Definimos juntos la frecuencia de las entregas y, en cada una, puedes probar los avances."],
+  ["key-round", "Código y documentación", "Al terminar, recibes el código fuente, la documentación y todos los accesos. El software es tuyo."],
+  ["users", "Formación para tu equipo", "Te acompañamos en la puesta en marcha para que tu equipo utilice el software desde el primer día."],
+  ["life-buoy", "Mantenimiento y mejoras", "Actualizaciones, copias de seguridad, soporte y mejoras. También con una bolsa de horas mensual."],
 ];
 ---
 
 <Base
   title="Cómo trabajamos · Proceso de desarrollo de software a medida · TraceIT"
-  description="Primera reunión gratuita, presupuesto cerrado por fases, prototipo navegable, entregas a tu ritmo y mantenimiento. Así trabajamos en TraceIT."
+  description="Primera reunión gratuita, presupuesto cerrado por fases, prototipo navegable, entregas acordadas y mantenimiento: el proceso de trabajo de TraceIT."
   active="proceso"
 >
   <PageHero
     full
     eyebrow="Cómo trabajamos"
     title="Un proceso claro, de la primera idea a la puesta en marcha"
-    lead="Sabes en todo momento qué estamos haciendo, cuánto cuesta y qué vas a recibir."
+    lead="Conoces en todo momento el estado del proyecto, su coste y lo que vas a recibir."
   />
 
   <section class="section on-dark section--divider" id="contenido" aria-labelledby="pasos-title">
     <div class="container process">
       <div class="sticky-head process__aside" data-reveal>
         <p class="eyebrow">Paso a paso</p>
-        <h2 class="h2" id="pasos-title">De la primera reunión al software funcionando</h2>
-        <p class="lead">Cada proyecto es distinto, pero la forma de trabajar es siempre la misma: por fases, decidiendo contigo y con resultados que puedes ver desde el principio.</p>
+        <h2 class="h2" id="pasos-title">De la primera reunión al software en funcionamiento</h2>
+        <p class="lead">Cada proyecto es distinto, pero el método es siempre el mismo: trabajo por fases, decisiones compartidas y avances visibles desde el principio.</p>
         <figure class="photo-frame">
           <Image src={planificacion} alt="Mano organizando fichas y diagramas de un proyecto en una pared" widths={[480, 720, 960, 1400]} sizes="(max-width: 960px) calc(100vw - 40px), (max-width: 1340px) 38vw, 480px" quality={72} />
-          <figcaption class="photo-caption"><Icon name="pen-tool" /> Validas cada pantalla con tu equipo antes de programar una sola línea.</figcaption>
+          <figcaption class="photo-caption"><Icon name="pen-tool" /> Validas cada pantalla con tu equipo antes de iniciar el desarrollo.</figcaption>
         </figure>
       </div>
       <ProcessSteps />
@@ -49,7 +49,7 @@ const deliverables = [
         <p class="eyebrow">Qué recibes</p>
         <h2 class="h2" id="recibes-title">Lo que incluye cada proyecto</h2>
         <div class="sec-head__side">
-          <p class="lead">Sea cual sea el tamaño del proyecto, siempre recibes esto.</p>
+          <p class="lead">Es lo que recibes en todos los proyectos, sea cual sea su tamaño.</p>
           <a class="link-arrow" href="/servicios/">Ver servicios y formas de colaborar <Icon name="arrow-right" /></a>
         </div>
       </div>

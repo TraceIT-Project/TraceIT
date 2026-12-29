@@ -10,7 +10,7 @@ coverAlt: Pasillo de un centro de datos entre filas de armarios de servidores
 metrics:
   - { value: "Días → minutos", label: "para localizar el origen de un error" }
   - { value: "+3.000", label: "tablas, informes y procesos documentados" }
-challenge: La compañía había ido sumando aplicaciones y bases de datos sin catálogo ni documentación. El significado de cada dato estaba en la cabeza de unas pocas personas, y cuando una cifra salía mal en un informe, encontrar su origen era una investigación manual de días entre sistemas y equipos.
+challenge: La compañía había ido sumando aplicaciones y bases de datos sin catálogo ni documentación. Solo unas pocas personas conocían el significado de cada dato y, cuando un informe mostraba una cifra incorrecta, localizar su origen requería varios días de revisión manual entre sistemas y equipos.
 solution: Implantamos una plataforma de catálogo y gobierno del dato conectada a las bases de datos, al data warehouse, a los procesos de carga y a las herramientas de BI. Con cada departamento definimos los responsables, un glosario común y controles de calidad automáticos. Ahora se puede seguir el recorrido de cada dato desde su origen hasta el informe, lo que se conoce como linaje.
 results:
   - { value: "Días → minutos", label: "para localizar el origen de un error en un informe" }

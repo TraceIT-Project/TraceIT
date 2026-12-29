@@ -10,7 +10,7 @@ coverAlt: Sala de servidores de un centro de datos con racks y cableado
 metrics:
   - { value: "4 h → 35 min", label: "ciclo diario de carga de datos" }
   - { value: "Bajo demanda", label: "actualización urgente de cada área" }
-challenge: La compañía tenía el data warehouse en sus propios servidores y lo cargaba con procesos nocturnos que tardaban horas y no avisaban cuando fallaban, así que los errores los descubrían los usuarios al abrir los informes. Cada informe aplicaba sus propias reglas de acceso, y cualquier cambio dependía del equipo de IT.
+challenge: La compañía tenía el data warehouse en sus propios servidores y lo cargaba con procesos nocturnos que tardaban horas y no avisaban cuando fallaban, por lo que eran los usuarios quienes detectaban los errores al abrir los informes. Cada informe aplicaba sus propias reglas de acceso, y cualquier cambio dependía del equipo de IT.
 solution: Diseñamos una plataforma en Azure y migramos los datos área por área, sin interrumpir el servicio. Según el origen, los datos se cargan completos o solo con los cambios, y después se limpian y se ordenan por capas. Todos los informes de Power BI parten de las mismas cifras y de una única tabla de permisos. Hoy el equipo de datos del cliente gestiona la plataforma por su cuenta.
 results:
   - { value: "4 h → 35 min", label: "ciclo diario de carga y transformación" }
@@ -40,7 +40,7 @@ order: 5
 
 ## Tecnologías que usamos
 
-- **Azure Data Lake y Delta Lake:** almacenamiento elástico en formato abierto, sin atar los datos a un único proveedor.
+- **Azure Data Lake y Delta Lake:** almacenamiento elástico en formato abierto, sin depender de un único proveedor.
 - **Azure Databricks:** procesamiento escalable bajo demanda y permisos a nivel de fila y de columna.
 - **dbt:** toda la lógica de negocio en SQL versionado, probado y documentado.
 - **Apache Airflow:** orquestación de las cargas por dominio, con dependencias, reintentos y actualizaciones urgentes.

@@ -2,19 +2,19 @@
 # PROYECTO DE EJEMPLO: sustituir por un proyecto real.
 title: Agentes de IA para atención al cliente y gestión de pedidos
 sector: Distribución industrial
-summary: Agentes de IA que leen los correos de los clientes, consultan el ERP y preparan respuestas y pedidos para que el equipo solo revise y confirme.
+summary: Agentes de IA que leen los correos de los clientes, consultan el ERP y preparan respuestas y pedidos para que el equipo los revise y confirme.
 categories: [ia, integracion]
 tags: [Agentes de IA, Automatización, ERP]
 cover: ../../assets/photos/proyecto-agentes-ia.jpg
 coverAlt: Auriculares con micrófono junto a un portátil en una oficina
 metrics:
   - { value: "−55 %", label: "tiempo de respuesta a clientes" }
-  - { value: "65 %", label: "pedidos por email sin teclear" }
-challenge: El equipo de atención al cliente recibía cada día cientos de correos con pedidos en PDF, consultas de plazos, dudas técnicas sobre productos y reclamaciones. Todo se leía, se buscaba en el ERP y se tecleaba a mano, y en temporada alta las respuestas se retrasaban días.
-solution: Desarrollamos un sistema de agentes de IA que clasifica cada correo, extrae los datos de los pedidos, consulta stock, precios y plazos en Sage 200, busca en el catálogo técnico y prepara la respuesta o el pedido. Ninguna respuesta sale sin que la valide una persona, y cada acción queda registrada para poder revisarla.
+  - { value: "65 %", label: "pedidos por email registrados automáticamente" }
+challenge: El equipo de atención al cliente recibía cada día cientos de correos con pedidos en PDF, consultas de plazos, dudas técnicas sobre productos y reclamaciones. Todo se leía, se consultaba en el ERP y se introducía a mano, y en temporada alta las respuestas se retrasaban días.
+solution: Desarrollamos un sistema de agentes de IA que clasifica cada correo, extrae los datos de los pedidos, consulta stock, precios y plazos en Sage 200, busca en el catálogo técnico y prepara la respuesta o el pedido. Una persona valida cada respuesta antes de enviarla y todas las acciones quedan registradas para su revisión.
 results:
   - { value: "−55 %", label: "tiempo medio de respuesta a clientes" }
-  - { value: "65 %", label: "de los pedidos por email registrados sin teclear" }
+  - { value: "65 %", label: "de los pedidos por email registrados automáticamente" }
   - { value: "24/7", label: "clasificación y preparación de respuestas" }
 stack: [Python, LangGraph, Azure OpenAI, PostgreSQL, pgvector, Sage 200, Microsoft Graph, React]
 duration: 9 meses
@@ -33,7 +33,7 @@ order: 2
 
 ## Cómo lo hicimos
 
-- **Meses 1-2 · Diagnóstico.** Analizamos seis meses de correos para medir qué tipos de consulta llegaban y cuánto tiempo consumía cada uno, y empezamos por los que más tiempo podían ahorrar.
+- **Meses 1-2 · Diagnóstico.** Analizamos seis meses de correos para medir qué tipos de consulta llegaban y cuánto tiempo consumía cada uno, y dimos prioridad a los de mayor ahorro potencial.
 - **Meses 3-5 · Primer agente.** Registro de pedidos por email, el caso con más volumen. Al principio funcionó en paralelo, sin enviar nada, para compararlo con el trabajo manual.
 - **Meses 6-8 · Más casos.** Consultas de plazos, asistente técnico y reclamaciones, cada uno con su batería de pruebas de calidad.
 - **Mes 9 · Formación y traspaso.** Formación a los usuarios y medición del ahorro real frente a la situación de partida.

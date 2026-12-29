@@ -23,7 +23,7 @@ order: 14
 
 ## Qué construimos
 
-- App para encargados con partes diarios, fotos y firma, también sin cobertura.
+- App para encargados con partes diarios, fotos y firma, disponible también sin cobertura.
 - Panel de oficina con horas, materiales y costes por obra.
 - Exportación mensual preparada para nóminas.
 - Avisos de desviaciones de coste respecto al presupuesto de la obra.

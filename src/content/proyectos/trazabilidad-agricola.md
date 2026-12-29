@@ -11,7 +11,7 @@ metrics:
   - { value: "100 %", label: "palets trazados hasta la parcela" }
   - { value: "10 → 2 días", label: "para liquidar a los socios" }
 challenge: Una cooperativa hortofrutícola con cientos de socios registraba en papel las entradas de fruta, los tratamientos y los partes de recolección, y después los pasaba a su ERP. La trazabilidad que pedían sus clientes se reconstruía a mano ante cada auditoría, y las liquidaciones a los socios tardaban más de una semana en cerrarse.
-solution: Construimos una plataforma con apps que funcionan sin cobertura en el campo y en el almacén, conectada con el ERP de la cooperativa. Cada entrada de fruta queda ligada a su parcela oficial y a sus tratamientos, y cada palet confeccionado, a las entradas que lo forman. Las liquidaciones se calculan solas a partir de esos datos.
+solution: Construimos una plataforma con apps que funcionan sin cobertura en el campo y en el almacén, conectada con el ERP de la cooperativa. Cada entrada de fruta queda ligada a su parcela oficial y a sus tratamientos, y cada palet confeccionado, a las entradas que lo forman. Las liquidaciones se calculan automáticamente a partir de esos datos.
 results:
   - { value: "100 %", label: "de los palets trazados hasta la parcela" }
   - { value: "10 → 2 días", label: "para cerrar las liquidaciones a socios" }
@@ -33,7 +33,7 @@ order: 9
 ## Cómo lo hicimos
 
 - **Meses 1-3 · Campo.** Parcelas, cuaderno de campo y app de recolección, probados durante el final de una campaña.
-- **Meses 4-7 · Entradas y almacén.** Báscula, confección y etiquetado de palets, aprovechando los lectores y las etiquetadoras que ya tenían.
+- **Meses 4-7 · Entradas y almacén.** Báscula, confección y etiquetado de palets, con los lectores y las etiquetadoras de los que ya disponía la cooperativa.
 - **Meses 8-11 · Liquidaciones e integración.** Cálculo de las liquidaciones y sincronización con el ERP para facturación y contabilidad.
 - **Meses 12-14 · Campaña completa.** Puesta en marcha al inicio de la campaña y acompañamiento en las instalaciones durante las primeras semanas.
 

@@ -10,7 +10,7 @@ coverAlt: Portátil con gráficos de análisis de datos en pantalla
 metrics:
   - { value: "−32 %", label: "error de previsión" }
   - { value: "−18 %", label: "stock inmovilizado" }
-challenge: Un fabricante industrial con miles de referencias y ventas muy estacionales planificaba compras y producción con una previsión en Excel que solo sabía mantener una persona. El resultado eran roturas de stock en temporada alta, exceso de inventario en las referencias de poca rotación y muchas horas cada mes recalculando cifras.
+challenge: Un fabricante industrial con miles de referencias y ventas muy estacionales planificaba compras y producción con una previsión en Excel que dependía de una sola persona. El resultado eran roturas de stock en temporada alta, exceso de inventario en las referencias de poca rotación y muchas horas cada mes recalculando cifras.
 solution: Construimos un sistema de previsión que se alimenta cada noche de las ventas y la producción registradas en Sage 200, entrena modelos por referencia y familia, y publica la previsión a 18 meses en un cuadro de mando y como propuesta de compras y fabricación. Ahora el equipo revisa y ajusta las previsiones en lugar de calcularlas.
 results:
   - { value: "−32 %", label: "error de previsión frente al Excel anterior" }
@@ -27,7 +27,7 @@ order: 3
 - Extracción diaria de ventas, pedidos, producción y stock desde la base de datos de Sage 200, sin modificar el ERP.
 - Limpieza del histórico: roturas de stock, promociones, referencias sustituidas y lanzamientos nuevos.
 - Modelos de previsión por referencia, familia y canal, que combinan métodos estadísticos y machine learning según cómo se vende cada producto.
-- Un cuadro de mando con la previsión, su fiabilidad y las desviaciones frente a lo que realmente se vendió.
+- Un cuadro de mando con la previsión, su fiabilidad y las desviaciones frente a las ventas reales.
 - Una propuesta automática de compras y órdenes de fabricación que el planificador revisa y valida.
 - Una pantalla para que el equipo comercial ajuste la previsión con información que no está en los datos, como la llegada de un cliente nuevo.
 

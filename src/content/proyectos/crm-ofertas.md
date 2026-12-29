@@ -10,8 +10,8 @@ coverAlt: Dos técnicos señalando un plano impreso sobre una mesa
 metrics:
   - { value: "2 h → 45 min", label: "reunión comercial semanal" }
   - { value: "100 %", label: "ofertas con próximo paso" }
-challenge: Una ingeniería mediana vendía proyectos con decenas de ofertas abiertas a la vez, repartidas entre correos, hojas de cálculo y la memoria de cada técnico. La reunión comercial semanal se iba en reconstruir en qué punto estaba cada oferta, y los clientes se daban de alta dos veces, en el Excel y en SAP Business One.
-solution: Construimos un CRM a medida, con muy pocas pantallas y pensado para su forma de vender. Cada oferta tiene un responsable y un próximo paso, y hay una vista preparada para la reunión semanal. Está conectado en ambos sentidos con SAP Business One, así que los clientes, las ofertas y los pedidos se dan de alta una sola vez.
+challenge: Una ingeniería mediana vendía proyectos con decenas de ofertas abiertas a la vez, repartidas entre correos, hojas de cálculo y la memoria de cada técnico. La reunión comercial semanal se dedicaba en gran parte a reconstruir el estado de cada oferta, y los clientes se daban de alta dos veces, en la hoja de cálculo y en SAP Business One.
+solution: Construimos un CRM a medida, con pocas pantallas y adaptado a su proceso comercial. Cada oferta tiene un responsable y un próximo paso, y hay una vista preparada para la reunión semanal. La conexión en ambos sentidos con SAP Business One permite que los clientes, las ofertas y los pedidos se den de alta una sola vez.
 results:
   - { value: "2 h → 45 min", label: "duración de la reunión comercial semanal" }
   - { value: "100 %", label: "de las ofertas con próximo paso y fecha" }
@@ -33,14 +33,14 @@ order: 7
 ## Cómo lo hicimos
 
 - **Mes 1 · Diseño con el equipo.** Talleres con dirección comercial y técnicos, y un prototipo navegable probado en una reunión semanal real.
-- **Meses 2-4 · Desarrollo.** Entregas cada dos semanas y reglas de sincronización acordadas campo a campo con el responsable de SAP.
-- **Mes 5 · Migración.** Carga de los clientes y las ofertas vivas desde las hojas de cálculo, revisada con cada responsable.
+- **Meses 2-4 · Desarrollo.** Entregas periódicas y reglas de sincronización acordadas campo a campo con el responsable de SAP.
+- **Mes 5 · Migración.** Carga de los clientes y las ofertas abiertas desde las hojas de cálculo, revisada con cada responsable.
 - **Mes 6 · Puesta en marcha.** Formación en la propia reunión semanal y acompañamiento durante las primeras semanas.
 
 ## Tecnologías que usamos
 
-- **React y TypeScript:** aplicación web rápida y sencilla, pensada para que todo el equipo la use sin una formación larga.
+- **React y TypeScript:** aplicación web rápida y sencilla, diseñada para que todo el equipo la utilice con una formación mínima.
 - **NestJS y PostgreSQL:** backend y base de datos del CRM, con el historial de cada cambio.
-- **SAP Business One Service Layer:** la API oficial de SAP para sincronizar clientes, ofertas y pedidos sin tocar la base de datos del ERP.
+- **SAP Business One Service Layer:** la API oficial de SAP para sincronizar clientes, ofertas y pedidos sin modificar la base de datos del ERP.
 - **React Native:** app móvil para iOS y Android con un único código.
 - **Azure:** alojamiento en la nube con copias de seguridad automáticas e inicio de sesión con Microsoft 365.

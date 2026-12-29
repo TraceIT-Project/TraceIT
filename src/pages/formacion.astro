@@ -31,21 +31,21 @@ const faqLd = {
   jsonLd={[...coursesLd, faqLd]}
   ctaText={{
     title: "Pide tu propuesta de formación a medida",
-    lead: "100 % online y adaptada a tu empresa. El precio depende del nivel y del número de participantes. La primera reunión es gratuita y sin compromiso.",
+    lead: "100\u00A0% online y adaptada a tu empresa. El precio depende del nivel y del número de participantes. La primera reunión es gratuita y sin compromiso.",
     button: "Pide tu propuesta",
   }}
 >
   <PageHero
     eyebrow="Formación en IA para empresas"
     title="Tu equipo, preparado para trabajar con IA"
-    lead="Formación práctica en ChatGPT, Claude, Microsoft Copilot y Gemini para pequeñas y medianas empresas. Cuatro niveles, 100 % online: desde quienes nunca han usado la IA hasta quienes quieren integrarla en los sistemas de su empresa."
+    lead={"Formación práctica en ChatGPT, Claude, Microsoft Copilot y Gemini para pequeñas y medianas empresas. Cuatro niveles, 100\u00A0% online: desde la iniciación hasta la integración de la IA en los sistemas de la empresa."}
   >
     <div class="hero__actions">
       <a class="btn btn--primary" href="/contacto/">Pide tu propuesta <Icon name="arrow-right" /></a>
       <a class="btn btn--ghost" href="#niveles">Ver los niveles</a>
     </div>
     <ul class="chips course-chips">
-      <li class="chip"><Icon name="monitor-smartphone" /> 100 % online</li>
+      <li class="chip"><Icon name="monitor-smartphone" /> 100&nbsp;% online</li>
       <li class="chip"><Icon name="graduation-cap" /> 4 niveles</li>
       <li class="chip"><Icon name="shield-check" /> Certificado y registro de asistencia</li>
       <li class="chip"><Icon name="life-buoy" /> 30 días de soporte</li>
@@ -58,7 +58,7 @@ const faqLd = {
         <p class="eyebrow">Niveles</p>
         <h2 class="h2" id="niveles-title">Cuatro niveles, un mismo itinerario</h2>
         <div class="sec-head__side">
-          <p class="lead">Cada persona empieza en el nivel que le corresponde y avanza según lo que necesita en su puesto. Preparamos los ejercicios con casos reales de tu empresa.</p>
+          <p class="lead">Cada persona empieza en el nivel que le corresponde y avanza según las necesidades de su puesto. Preparamos los ejercicios con casos reales de tu empresa.</p>
         </div>
       </div>
       <div class="levels" data-stagger>
@@ -81,8 +81,8 @@ const faqLd = {
       <div class="law" data-reveal>
         <span class="icon-box"><Icon name="shield-check" /></span>
         <div>
-          <h2 id="ley-title">La normativa europea también pide formar en IA</h2>
-          <p>El artículo 4 del Reglamento Europeo de Inteligencia Artificial pide a las empresas que usan IA que adopten medidas para promover la alfabetización en IA de su personal. No exige un título concreto, pero conviene poder demostrar lo que se ha hecho. Por eso cada nivel incluye certificado y registro de asistencia.</p>
+          <h2 id="ley-title">La normativa europea contempla la formación en IA</h2>
+          <p>El artículo 4 del Reglamento Europeo de Inteligencia Artificial pide a las empresas que usan IA que adopten medidas para promover la alfabetización en IA de su personal. No exige un título concreto, pero conviene poder acreditar la formación realizada. Por ello, cada nivel incluye certificado y registro de asistencia.</p>
         </div>
       </div>
     </div>
@@ -98,7 +98,7 @@ const faqLd = {
           <dl class="level__facts">
             <div><dt>Duración</dt><dd>{l.hours} horas</dd></div>
             <div><dt>Sesiones</dt><dd>{l.sessions}</dd></div>
-            <div><dt>Modalidad</dt><dd>100 % online</dd></div>
+            <div><dt>Modalidad</dt><dd>100&nbsp;% online</dd></div>
           </dl>
         </div>
 
@@ -129,7 +129,7 @@ const faqLd = {
               <details>
                 <summary>Casos prácticos por departamento<span class="faq__icon" aria-hidden="true"></span></summary>
                 <div class="faq__answer">
-                  <p>Son ejemplos: elegimos los casos definitivos contigo durante el diagnóstico.</p>
+                  <p>Estos casos son orientativos. Los definitivos se acuerdan contigo durante el diagnóstico.</p>
                   <ul class="cases">{l.cases.map(([area, text]) => <li><b>{area}</b><span>{text}</span></li>)}</ul>
                 </div>
               </details>
@@ -160,7 +160,7 @@ const faqLd = {
         <p class="eyebrow">Cómo elegir</p>
         <h2 class="h2" id="eleccion-title">¿Qué nivel necesita cada persona?</h2>
         <div class="sec-head__side">
-          <p class="lead">No hace falta que todos hagan todo: cada persona llega hasta el nivel que le resulta útil en su puesto.</p>
+          <p class="lead">No es necesario completar los cuatro niveles: cada persona llega hasta el que necesita en su puesto.</p>
         </div>
       </div>
       <div class="paths" data-stagger>
@@ -182,9 +182,9 @@ const faqLd = {
     <div class="container">
       <div class="sec-head sec-head--split" data-reveal>
         <p class="eyebrow">Cómo trabajamos</p>
-        <h2 class="h2" id="metodo-title">Enseñamos lo que aplicamos cada día</h2>
+        <h2 class="h2" id="metodo-title">Formación basada en la experiencia práctica</h2>
         <div class="sec-head__side">
-          <p class="lead">TraceIT es una consultora de software, datos e inteligencia artificial. Implantamos IA y agentes en empresas, y llevamos esa experiencia a cada sesión.</p>
+          <p class="lead">TraceIT es una consultora de software, datos e inteligencia artificial. Implantamos IA y agentes en empresas, y aplicamos esa experiencia en cada sesión.</p>
         </div>
       </div>
       <div class="profiles" data-stagger>

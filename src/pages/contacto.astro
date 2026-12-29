@@ -49,7 +49,7 @@ const needs = [
           <input type="checkbox" name="botcheck" hidden />
 
           <h2>Háblanos de tu proyecto</h2>
-          <p class="form__intro">Cuanto más nos cuentes, mejor podremos ayudarte. Puedes dejar en blanco los campos opcionales.</p>
+          <p class="form__intro">Cuanta más información incluyas, mejor podremos orientarte. Los campos opcionales pueden quedar en blanco.</p>
 
           <fieldset>
             <legend>¿Qué necesitas? <span class="opt">(puedes marcar varias opciones)</span></legend>
@@ -81,7 +81,7 @@ const needs = [
             </div>
             <div class="field field--full">
               <label for="f-message">Cuéntanos tu proyecto</label>
-              <textarea class="input" id="f-message" name="message" rows="6" required aria-describedby="e-message" placeholder="A qué se dedica tu empresa, qué problema quieres resolver y qué herramientas usas ahora."></textarea>
+              <textarea class="input" id="f-message" name="message" rows="6" required aria-describedby="e-message" placeholder="Actividad de tu empresa, problema que quieres resolver y herramientas que utilizas actualmente."></textarea>
               <p class="field__error" id="e-message"><Icon name="circle-alert" /><span></span></p>
             </div>
           </div>
@@ -108,22 +108,22 @@ const needs = [
 
         <div class="form-success" data-form-success hidden>
           <svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24" pathLength="1"></circle><path d="M15 27l7 7 15-15" pathLength="1"></path></svg>
-          <h2 tabindex="-1">¡Mensaje enviado!</h2>
-          <p>Gracias por escribirnos. Te responderemos en menos de 24 horas para concertar la primera reunión.</p>
+          <h2 tabindex="-1">Mensaje enviado</h2>
+          <p>Gracias por contactar con nosotros. Te responderemos en menos de 24 horas para concertar la primera reunión.</p>
           <a class="btn btn--outline" href="/">Volver al inicio</a>
         </div>
       </div>
 
       <aside class="panel" data-reveal style="--i:1">
-        <h2>Qué pasa después</h2>
+        <h2>Próximos pasos</h2>
         <ol class="next-steps">
           <li><strong>Te respondemos en menos de 24 horas</strong>Revisamos tu mensaje y te proponemos una fecha para hablar.</li>
-          <li><strong>Reunión inicial gratuita</strong>Nos cuentas tu caso con calma; nosotros escuchamos y preguntamos.</li>
+          <li><strong>Reunión inicial gratuita</strong>Analizamos contigo tu situación, tus necesidades y tus objetivos.</li>
           <li><strong>Propuesta y presupuesto cerrado</strong>Te enviamos el alcance, el plan por fases y el precio.</li>
         </ol>
         {SITE.bookingUrl && (
           <div class="booking">
-            <p><strong>¿Prefieres hablar directamente?</strong> Elige un hueco en nuestra agenda para una videollamada de 30 minutos.</p>
+            <p><strong>¿Prefieres hablar directamente?</strong> Reserva una videollamada de 30 minutos en nuestra agenda.</p>
             <a class="btn btn--primary" href={SITE.bookingUrl} target="_blank" rel="noopener">Reserva una reunión <Icon name="calendar-check" /><span class="sr-only"> (se abre en una pestaña nueva)</span></a>
           </div>
         )}

@@ -9,9 +9,9 @@ cover: ../../assets/photos/proyecto-asesoria.jpg
 coverAlt: Documentos fiscales, calculadora y bolígrafo sobre una mesa
 metrics:
   - { value: "−70 %", label: "tiempo de gestión documental" }
-  - { value: "+2.000", label: "documentos al mes sin teclear" }
+  - { value: "+2.000", label: "documentos al mes registrados automáticamente" }
 challenge: Los clientes enviaban sus facturas por correo, mensajería o en papel, y el equipo las clasificaba y registraba a mano en el programa contable.
-solution: Creamos un portal donde los clientes suben su documentación y un sistema que extrae los datos de cada factura, la clasifica y la registra en el programa contable. El equipo solo tiene que revisarla.
+solution: Creamos un portal donde los clientes suben su documentación y un sistema que extrae los datos de cada factura, la clasifica y la registra en el programa contable. El equipo se ocupa únicamente de la revisión.
 results:
   - { value: "−70 %", label: "tiempo de gestión documental" }
   - { value: "+2.000", label: "documentos al mes procesados" }
@@ -30,7 +30,7 @@ order: 15
 
 ## Cómo lo hicimos
 
-- **Mes 1 · Portal.** Portal de clientes para subir documentos, con el mismo aspecto de la asesoría y acceso seguro.
+- **Mes 1 · Portal.** Portal de clientes para subir documentos, con la imagen corporativa de la asesoría y acceso seguro.
 - **Mes 2 · Extracción con IA.** Lectura automática de facturas probada con miles de documentos reales del año anterior, hasta alcanzar la precisión acordada.
 - **Mes 3 · Contabilidad y avisos.** Registro en el programa contable con revisión humana de los casos dudosos, y avisos automáticos a clientes.
 
