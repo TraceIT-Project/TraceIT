@@ -4,38 +4,14 @@ import Base from "../layouts/Base.astro";
 import PageHero from "../components/PageHero.astro";
 import Icon from "../components/Icon.astro";
 import equipo from "../assets/photos/equipo-postits.jpg";
+import { SOCIOS } from "../data/equipo";
 
-// Cifras reales de la trayectoria del equipo (sin atribuirlas a nadie)
+// Cifras de la trayectoria del equipo
 const figures = [
   ["+10 TB", "de datos al día en las plataformas más grandes en las que hemos trabajado"],
   ["+40", "procesos de negocio automatizados por el equipo"],
-  ["6", "sectores: aeroespacial y defensa, banca, industria, agroalimentario, hostelería y consultoría"],
+  ["12", "sectores, entre ellos aeroespacial y defensa, banca, seguros, industria, logística y salud"],
   ["3", "nubes en las que desplegamos: AWS, Azure y Google Cloud"],
-];
-
-// Perfiles del equipo, sin nombres
-const profiles = [
-  {
-    icon: "monitor-smartphone",
-    title: "Ingeniería de software y cloud",
-    role: "Dirección técnica y arquitectura",
-    text: "Aplicaciones web, APIs y plataformas en la nube. Experiencia liderando equipos de desarrollo en proyectos aeroespaciales, de defensa y de banca, con requisitos muy altos de seguridad y calidad.",
-    stack: ["Angular", "React", "Node.js", "Java", ".NET", "Kubernetes", "Terraform"],
-  },
-  {
-    icon: "database",
-    title: "Ingeniería de datos y automatización",
-    role: "Arquitectura de datos e IA aplicada",
-    text: "Plataformas de datos a gran escala, integración de sistemas y automatización con IA. Flujos de más de 10 TB al día y más de 40 procesos automatizados en empresas industriales y agroalimentarias.",
-    stack: ["Python", "Kafka", "Databricks", "dbt", "Snowflake", "Airbyte"],
-  },
-  {
-    icon: "chart-no-axes-combined",
-    title: "Datos, analítica e inteligencia artificial",
-    role: "Analítica y machine learning",
-    text: "Convertimos datos en bruto en información útil: data warehouse, cuadros de mando, modelos de machine learning y búsqueda con IA en documentos.",
-    stack: ["BigQuery", "PostgreSQL", "Power BI", "PyTorch", "Hugging Face", "FastAPI"],
-  },
 ];
 
 const values = [
@@ -57,7 +33,7 @@ const rigor = [
 
 <Base
   title="Nosotros · TraceIT, desarrollo de software a medida en Málaga"
-  description="Consultora de software, datos e inteligencia artificial en Málaga: un equipo senior que diseña y construye herramientas a medida para tu empresa."
+  description="Consultora de software, datos e inteligencia artificial en Málaga, fundada por tres socios que dirigen cada área y el equipo que diseña y construye herramientas a medida para tu empresa."
   active="nosotros"
 >
   <PageHero
@@ -95,7 +71,52 @@ const rigor = [
     </div>
   </section>
 
-  <section class="section section--soft" aria-labelledby="trayectoria-title">
+  <section class="section section--soft" aria-labelledby="equipo-title">
+    <div class="container">
+      <div class="sec-head sec-head--split" data-reveal>
+        <p class="eyebrow">El equipo</p>
+        <h2 class="h2" id="equipo-title">Tres socios fundadores, cada uno al frente de un área</h2>
+        <div class="sec-head__side">
+          <p class="lead">TraceIT nace de la unión de tres socios con una larga trayectoria en software, datos e inteligencia artificial. Cada uno dirige un área y al equipo que la forma, de modo que todos los proyectos cuentan con la supervisión directa de uno de ellos.</p>
+        </div>
+      </div>
+      <div class="founders" data-stagger>
+        {SOCIOS.map((s) => (
+          <article class="founder">
+            <div class="founder__photo">
+              {s.photo ? (
+                <Image src={s.photo} alt={`Retrato de ${s.name}`} widths={[360, 540, 720, 900]} sizes="(max-width: 560px) calc(100vw - 40px), (max-width: 1100px) 300px, 400px" quality={78} />
+              ) : (
+                <span class="founder__initials" aria-hidden="true">{s.initials}</span>
+              )}
+            </div>
+            <div class="founder__body">
+              <p class="founder__role">Socio fundador</p>
+              <h3>{s.name}</h3>
+              <p class="founder__area">{s.area}</p>
+              <p class="founder__text">{s.text}</p>
+              <dl class="founder__meta">
+                <div><dt>Sectores</dt><dd>{s.sectors.join(" · ")}</dd></div>
+              </dl>
+              <ul class="chips" aria-label="Tecnologías">{s.stack.map((t) => <li class="chip">{t}</li>)}</ul>
+              <a class="founder__link" href={s.linkedin} target="_blank" rel="noopener" aria-label={`Perfil de ${s.name} en LinkedIn (se abre en otra pestaña)`}>
+                <Icon name="linkedin" /><span>Ver perfil en LinkedIn</span><Icon name="arrow-up-right" />
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
+      <div class="team-band" data-reveal>
+        <span class="icon-box"><Icon name="users" /></span>
+        <div>
+          <h3>Con un equipo especializado en cada área</h3>
+          <p>Cada socio dirige a los desarrolladores y especialistas de su área. Así, cada proyecto cuenta con la dirección de un socio y con los perfiles que necesita en cada fase, del diseño a la puesta en marcha.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="trayectoria-title">
     <div class="container">
       <div class="sec-head sec-head--split" data-reveal>
         <p class="eyebrow">Trayectoria</p>
@@ -109,29 +130,6 @@ const rigor = [
           <div class="figure"><dt>{value}</dt><dd>{label}</dd></div>
         ))}
       </dl>
-    </div>
-  </section>
-
-  <section class="section" aria-labelledby="equipo-title">
-    <div class="container">
-      <div class="sec-head sec-head--split" data-reveal>
-        <p class="eyebrow">El equipo</p>
-        <h2 class="h2" id="equipo-title">Un equipo pequeño y con experiencia</h2>
-        <div class="sec-head__side">
-          <p class="lead">Quien te atiende en la primera reunión es quien diseña y construye tu proyecto. Siempre hablas con la persona que hace el trabajo, sin intermediarios.</p>
-        </div>
-      </div>
-      <div class="profiles" data-stagger>
-        {profiles.map((p) => (
-          <article class="card spot profile">
-            <span class="icon-box"><Icon name={p.icon} /></span>
-            <h3>{p.title}</h3>
-            <p class="profile__role">{p.role}</p>
-            <p>{p.text}</p>
-            <ul class="chips">{p.stack.map((s) => <li class="chip">{s}</li>)}</ul>
-          </article>
-        ))}
-      </div>
     </div>
   </section>
 

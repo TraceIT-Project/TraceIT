@@ -4,6 +4,7 @@ import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import Cta from "../components/Cta.astro";
 import { SITE } from "../data/site";
+import { SOCIOS } from "../data/equipo";
 
 interface Props {
   title: string;
@@ -38,6 +39,7 @@ const organization = {
     { "@type": "Place", name: "Latinoamérica" },
   ],
   sameAs: [SITE.linkedin],
+  founder: SOCIOS.map((s) => ({ "@type": "Person", name: s.name, jobTitle: s.jobTitle, sameAs: [s.linkedin] })),
 };
 ---
 

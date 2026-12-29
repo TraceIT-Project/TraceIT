@@ -3001,17 +3001,209 @@ a.contact-item:hover {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
 }
-.profile .profile__role {
-  margin-top: 6px;
+
+/* Nosotros: socios fundadores */
+.founders {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.founder {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: #fff;
+  transition: border-color 0.3s, box-shadow 0.45s var(--ease-out), transform 0.45s var(--ease-out);
+}
+.founder:hover {
+  border-color: rgba(0, 173, 154, 0.35);
+  box-shadow: var(--shadow);
+  transform: translateY(-3px);
+}
+.founder__photo {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background:
+    radial-gradient(120% 80% at 85% 0%, rgba(47, 208, 188, 0.28), transparent 60%),
+    linear-gradient(160deg, var(--navy-800), var(--navy-950));
+}
+/* Rejilla de fondo, como en las portadas; queda tapada cuando hay foto */
+.founder__photo::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(186, 212, 240, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(186, 212, 240, 0.08) 1px, transparent 1px);
+  background-size: 32px 32px;
+  -webkit-mask-image: radial-gradient(ellipse 90% 80% at 50% 40%, #000 30%, transparent 85%);
+  mask-image: radial-gradient(ellipse 90% 80% at 50% 40%, #000 30%, transparent 85%);
+}
+/* La foto rellena el hueco sin imponer su altura: así todas miden lo mismo sea cual sea su proporción */
+.founder__photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 22%;
+  transition: transform 0.8s var(--ease-out);
+}
+.founder:hover .founder__photo img {
+  transform: scale(1.03);
+}
+.founder__initials {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-size: clamp(3.2rem, 5.5vw, 4.6rem);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  color: #fff;
+}
+.founder__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: clamp(22px, 2.2vw, 30px);
+}
+.founder__role {
   font-family: var(--font-mono);
-  font-size: 0.75rem;
+  font-size: 0.72rem;
+  line-height: 1.5;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--teal-700);
 }
-.profile .chips {
+.founder h3 {
+  margin-top: 8px;
+  font-size: clamp(1.25rem, 1.6vw, 1.45rem);
+}
+.founder__area {
+  margin-top: 4px;
+  font-weight: 500;
+  color: var(--teal-700);
+}
+.founder__text {
+  margin-top: 14px;
+  font-size: 0.95rem;
+}
+.founder__meta {
+  margin: 18px 0 0;
+}
+.founder__meta dt {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.founder__meta dd {
+  margin: 4px 0 0;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+.founder .chips {
+  margin: 16px 0 22px;
+}
+.founder__link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   margin-top: auto;
-  padding-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: var(--navy-800);
+  transition: color 0.2s;
+}
+.founder__link .icon {
+  width: 18px;
+  height: 18px;
+}
+.founder__link .icon:last-child {
+  margin-left: auto;
+  color: var(--muted);
+  transition: transform 0.3s var(--ease-out), color 0.2s;
+}
+.founder__link:hover {
+  color: var(--teal-700);
+}
+.founder__link:hover .icon:last-child {
+  color: var(--teal-700);
+  transform: translate(2px, -2px);
+}
+/* En tres columnas, las fichas comparten filas: sectores, tecnologías y LinkedIn
+   quedan a la misma altura aunque los textos tengan distinta longitud */
+@media (min-width: 1101px) {
+  @supports (grid-template-rows: subgrid) {
+    .founders {
+      row-gap: 0;
+    }
+    .founder {
+      display: grid;
+      grid-row: span 8;
+      grid-template-rows: subgrid;
+      row-gap: 0;
+    }
+    .founder__body {
+      display: grid;
+      grid-row: span 7;
+      grid-template-rows: subgrid;
+      row-gap: 0;
+    }
+    .founder__body > * {
+      align-self: start;
+    }
+    .founder__link {
+      align-self: end;
+    }
+  }
+}
+/* Escritorio estrecho: fichas algo más compactas para que las tecnologías
+   ocupen dos filas en las tres y no quede hueco bajo ninguna */
+@media (min-width: 1101px) and (max-width: 1259px) {
+  .founders {
+    column-gap: 16px;
+  }
+  .founder .chips {
+    gap: 5px;
+  }
+  .founder .chip {
+    padding: 4px 8px;
+    font-size: 0.78rem;
+  }
+}
+/* Y en este tramo los tres textos ocupan las mismas líneas: sin hueco antes de Sectores */
+@media (min-width: 1186px) and (max-width: 1259px) {
+  .founder__text {
+    font-size: 0.9rem;
+  }
+}
+.team-band {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+  padding: clamp(22px, 2.4vw, 30px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: #fff;
+}
+.team-band h3 {
+  font-size: 1.1rem;
+}
+.team-band p {
+  margin-top: 4px;
+  max-width: 78ch;
+  font-size: 0.95rem;
 }
 .value {
   padding: 28px 24px;
@@ -3973,6 +4165,18 @@ textarea.input {
 }
 
 @media (max-width: 1100px) {
+  /* Socios en tableta: una ficha por fila, con la foto a la izquierda */
+  .founders {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .founder {
+    display: grid;
+    grid-template-columns: clamp(200px, 30%, 300px) minmax(0, 1fr);
+  }
+  .founder__photo {
+    aspect-ratio: auto;
+    min-height: 100%;
+  }
   .sector-panel {
     grid-template-columns: minmax(0, 1fr);
     align-content: start;
@@ -4173,6 +4377,11 @@ textarea.input {
   :root {
     --header-h: 68px;
   }
+  .team-band {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
   body {
     font-size: 1rem;
   }
@@ -4305,6 +4514,18 @@ textarea.input {
   }
   .cta-panel {
     border-radius: 24px;
+  }
+}
+
+/* Socios en móvil: ficha vertical con la foto arriba */
+@media (max-width: 560px) {
+  .founder {
+    display: flex;
+  }
+  .founder__photo {
+    aspect-ratio: 1 / 1;
+    max-height: 400px;
+    min-height: 0;
   }
 }
 

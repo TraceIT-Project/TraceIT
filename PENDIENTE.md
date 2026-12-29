@@ -15,6 +15,7 @@ Solo lo que falta por hacer. Al terminar una tarea, bórrala de esta lista.
 - [ ] **Prueba del formulario**: enviar un mensaje desde <https://traceit.es/contacto/> y comprobar que llega a `info@traceit.es` y que «Responder» contesta al remitente.
 - [ ] **Revisión legal**: que un asesor revise el aviso legal, la privacidad y las cookies (son una plantilla orientativa).
 - [ ] **Textos de «Nosotros»**: confirmar que la misión, el significado del nombre y los valores os representan.
+- [ ] **Fichas de los socios** (`src/data/equipo.ts`): las trayectorias, los sectores y las tecnologías se han redactado a partir de los perfiles anónimos que había en la web y de las áreas de cada uno. Que cada socio revise la suya y que su LinkedIn cuente lo mismo (TraceIT como empresa actual y el mismo cargo), porque los clientes lo van a contrastar.
 
 
 ## Después del lanzamiento
